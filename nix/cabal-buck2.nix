@@ -71,4 +71,16 @@
       default = "r0";
     };
   };
+  "0.6.0.0" = {
+    sha256 = "b7045023ecb4f5c23af439ce729398c27f1c63ab422c59a652036a5e8cc7beb4";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/cabal-buck2-0.6.0.0-r0-2e0da9aa0939d67397e3ce156e9188db63e77bad8de2039ccce17fe047e88cbe.nix;
+        revNum = 0;
+        revTimestamp = "2026-11-28T12:07:38Z";
+        sha256 = "2e0da9aa0939d67397e3ce156e9188db63e77bad8de2039ccce17fe047e88cbe";
+      };
+      default = "r0";
+    };
+  };
 }

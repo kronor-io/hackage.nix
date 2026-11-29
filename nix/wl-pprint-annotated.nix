@@ -116,7 +116,13 @@
         revTimestamp = "2025-04-10T15:40:21Z";
         sha256 = "fefa8c901a324bd221d3fd1e3fef2df755a8528c27c7c2df140d207d82332a6e";
       };
-      default = "r4";
+      r5 = {
+        nix = import ../hackage/wl-pprint-annotated-0.1.0.1-r5-8254706a9fd7b9314f65fd827d2b6982c6022f5cc842eaa5a7771b86a74729ee.nix;
+        revNum = 5;
+        revTimestamp = "2026-11-28T17:36:21Z";
+        sha256 = "8254706a9fd7b9314f65fd827d2b6982c6022f5cc842eaa5a7771b86a74729ee";
+      };
+      default = "r5";
     };
   };
   "0.1.0.2" = {
@@ -128,7 +134,37 @@
         revTimestamp = "2026-07-21T14:21:30Z";
         sha256 = "9f865eb75591303c0f5568dc6a9634453e05cc96c219a749bdcf16d44bd682be";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/wl-pprint-annotated-0.1.0.2-r1-ad9fd6686e9fad34d2bcf3ffb79f913d3d4ca9366e54de9b91e60d37b4fad3de.nix;
+        revNum = 1;
+        revTimestamp = "2026-11-28T17:36:10Z";
+        sha256 = "ad9fd6686e9fad34d2bcf3ffb79f913d3d4ca9366e54de9b91e60d37b4fad3de";
+      };
+      default = "r1";
+    };
+  };
+  "0.1.0.3" = {
+    sha256 = "27d298366a2c093fcf150cc7c034b6653077e0b446092c538341b48d0de217f6";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/wl-pprint-annotated-0.1.0.3-r0-cd05bc986eb81b56211627923f3fc12470987c5d7d1a45b3d7dd803b89daf3ab.nix;
+        revNum = 0;
+        revTimestamp = "2026-11-28T17:18:40Z";
+        sha256 = "cd05bc986eb81b56211627923f3fc12470987c5d7d1a45b3d7dd803b89daf3ab";
+      };
+      r1 = {
+        nix = import ../hackage/wl-pprint-annotated-0.1.0.3-r1-769d118715c218f34638fc045e1eefbf9136a69d5d0006de0ab47f2bfc92a519.nix;
+        revNum = 1;
+        revTimestamp = "2026-11-28T17:35:24Z";
+        sha256 = "769d118715c218f34638fc045e1eefbf9136a69d5d0006de0ab47f2bfc92a519";
+      };
+      r2 = {
+        nix = import ../hackage/wl-pprint-annotated-0.1.0.3-r2-b46894fb2c9e4cf699621364f40399cd9cda7d5948f9731e12220c4db2e28f8a.nix;
+        revNum = 2;
+        revTimestamp = "2026-11-28T17:35:53Z";
+        sha256 = "b46894fb2c9e4cf699621364f40399cd9cda7d5948f9731e12220c4db2e28f8a";
+      };
+      default = "r2";
     };
   };
 }

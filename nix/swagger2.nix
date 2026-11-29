@@ -1013,4 +1013,16 @@
       default = "r0";
     };
   };
+  "2.9.2" = {
+    sha256 = "10988b289573861e978fdb0eab74a3459072b571053bfe4bb576151fcd508a93";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/swagger2-2.9.2-r0-35dd475b6e8ae748348d9632480151389454544893c1b994d3ba58d62de0d271.nix;
+        revNum = 0;
+        revTimestamp = "2026-11-28T19:54:08Z";
+        sha256 = "35dd475b6e8ae748348d9632480151389454544893c1b994d3ba58d62de0d271";
+      };
+      default = "r0";
+    };
+  };
 }
