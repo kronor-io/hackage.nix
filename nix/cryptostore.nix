@@ -146,7 +146,13 @@
         revTimestamp = "2026-09-27T09:45:26Z";
         sha256 = "903cba3b88df259af213d7d6e9b55de6479b8c32fe173f7fc801c7f3e1bccce8";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/cryptostore-0.6.0.0-r1-a071924569c8b51a435a1991376af9b79843af08a409aa27000b7a2d49e9faaa.nix;
+        revNum = 1;
+        revTimestamp = "2026-11-29T16:00:36Z";
+        sha256 = "a071924569c8b51a435a1991376af9b79843af08a409aa27000b7a2d49e9faaa";
+      };
+      default = "r1";
     };
   };
 }

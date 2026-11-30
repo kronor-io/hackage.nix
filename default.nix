@@ -13071,6 +13071,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "parco-parsec" = import ./nix/parco-parsec.nix;
   "parcom-lib" = import ./nix/parcom-lib.nix;
   "parconc-examples" = import ./nix/parconc-examples.nix;
+  "parentheses-less" = import ./nix/parentheses-less.nix;
   "pareto" = import ./nix/pareto.nix;
   "pareto-front" = import ./nix/pareto-front.nix;
   "paripari" = import ./nix/paripari.nix;
