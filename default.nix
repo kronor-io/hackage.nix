@@ -9163,6 +9163,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "hsmodetweaks" = import ./nix/hsmodetweaks.nix;
   "hsmrc" = import ./nix/hsmrc.nix;
   "hsmrc-marc8" = import ./nix/hsmrc-marc8.nix;
+  "hsmt" = import ./nix/hsmt.nix;
   "hsmtpclient" = import ./nix/hsmtpclient.nix;
   "hsndfile" = import ./nix/hsndfile.nix;
   "hsndfile-storablevector" = import ./nix/hsndfile-storablevector.nix;
@@ -9372,6 +9373,8 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "http-download" = import ./nix/http-download.nix;
   "http-encodings" = import ./nix/http-encodings.nix;
   "http-enumerator" = import ./nix/http-enumerator.nix;
+  "http-env" = import ./nix/http-env.nix;
+  "http-env-gen" = import ./nix/http-env-gen.nix;
   "http-exchange" = import ./nix/http-exchange.nix;
   "http-exchange-instantiations" = import ./nix/http-exchange-instantiations.nix;
   "http-grammar" = import ./nix/http-grammar.nix;
@@ -15471,6 +15474,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "semirings" = import ./nix/semirings.nix;
   "semver" = import ./nix/semver.nix;
   "semver-range" = import ./nix/semver-range.nix;
+  "senbei" = import ./nix/senbei.nix;
   "sendfile" = import ./nix/sendfile.nix;
   "sendgrid-haskell" = import ./nix/sendgrid-haskell.nix;
   "sendgrid-v3" = import ./nix/sendgrid-v3.nix;
