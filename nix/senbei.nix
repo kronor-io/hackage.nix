@@ -35,4 +35,16 @@
       default = "r0";
     };
   };
+  "1.0.3" = {
+    sha256 = "a32f282cc00030a9d8308fc8034945123c8ed429fb851a5a805dc1e79d3a5443";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/senbei-1.0.3-r0-1084701fbd7af8723622c4bb297bf332f92e643da9806282860b8a62a101ce6c.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-01T23:53:32Z";
+        sha256 = "1084701fbd7af8723622c4bb297bf332f92e643da9806282860b8a62a101ce6c";
+      };
+      default = "r0";
+    };
+  };
 }

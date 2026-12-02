@@ -227,4 +227,16 @@
       default = "r0";
     };
   };
+  "0.8.0" = {
+    sha256 = "472c2975d79d18bf19b0bed7168510fc7d3964cdca093dd236cd17d7c3f4c3e7";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hsjuiz-0.8.0-r0-158269b4ac03323d5b0da45986a56eb0510b9ce6916563cab878de2a6d8fcb91.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-01T11:36:18Z";
+        sha256 = "158269b4ac03323d5b0da45986a56eb0510b9ce6916563cab878de2a6d8fcb91";
+      };
+      default = "r0";
+    };
+  };
 }

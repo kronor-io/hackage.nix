@@ -356,7 +356,13 @@
         revTimestamp = "2024-01-29T14:26:23Z";
         sha256 = "c368a22ba31705d8c0e6c02004d7bb56d0e8ae3f43def5988f3712690ab19348";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/liquid-fixpoint-0.9.6.3-r1-73340e563e9f3e8d626c3269fd60ce99d2cc2981d215bee868b1ef24120268de.nix;
+        revNum = 1;
+        revTimestamp = "2026-12-01T10:55:26Z";
+        sha256 = "73340e563e9f3e8d626c3269fd60ce99d2cc2981d215bee868b1ef24120268de";
+      };
+      default = "r1";
     };
   };
   "0.9.6.3.1" = {
@@ -368,7 +374,13 @@
         revTimestamp = "2024-08-21T14:39:13Z";
         sha256 = "c55faa535c067479877dd2ae997c24c7e54ec4e86666407bc799759760a73ef0";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/liquid-fixpoint-0.9.6.3.1-r1-87acd19826ed90a6f122f53701396a574bc33e05cee47ff26a70f007ccb4b8c8.nix;
+        revNum = 1;
+        revTimestamp = "2026-12-01T10:55:10Z";
+        sha256 = "87acd19826ed90a6f122f53701396a574bc33e05cee47ff26a70f007ccb4b8c8";
+      };
+      default = "r1";
     };
   };
   "0.9.6.3.2" = {
@@ -380,7 +392,13 @@
         revTimestamp = "2025-03-06T19:29:23Z";
         sha256 = "79fc88e13d7ba4484549a8a07f2ba32865eccfec085096fc42450d4fc595a22e";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/liquid-fixpoint-0.9.6.3.2-r1-be8c57f553c457314703fc7708453b75633f588fea72eba766065312d4c15ca7.nix;
+        revNum = 1;
+        revTimestamp = "2026-12-01T10:54:46Z";
+        sha256 = "be8c57f553c457314703fc7708453b75633f588fea72eba766065312d4c15ca7";
+      };
+      default = "r1";
     };
   };
   "0.9.6.3.3" = {
@@ -392,7 +410,13 @@
         revTimestamp = "2025-03-22T18:50:32Z";
         sha256 = "0587a0a22811525e8cb787052115bd7163278d1b069269a65b8de58233587d90";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/liquid-fixpoint-0.9.6.3.3-r1-b6f7fecad1a54d86b4ca27d17b0df1dd04f939966208fd8fcaa2fcb3b098eed4.nix;
+        revNum = 1;
+        revTimestamp = "2026-12-01T10:53:38Z";
+        sha256 = "b6f7fecad1a54d86b4ca27d17b0df1dd04f939966208fd8fcaa2fcb3b098eed4";
+      };
+      default = "r1";
     };
   };
   "0.9.6.3.4" = {
@@ -404,7 +428,13 @@
         revTimestamp = "2026-01-14T14:24:17Z";
         sha256 = "30ab809184b1f7400fa3df3f9e78b474490e303e0839168d322001119657e3cb";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/liquid-fixpoint-0.9.6.3.4-r1-e617458454f658fe53ef05e2e56a4a5af546e2c5ecfeb8b4b8352c02b0fef0a7.nix;
+        revNum = 1;
+        revTimestamp = "2026-12-01T10:53:16Z";
+        sha256 = "e617458454f658fe53ef05e2e56a4a5af546e2c5ecfeb8b4b8352c02b0fef0a7";
+      };
+      default = "r1";
     };
   };
   "0.9.6.3.5" = {
@@ -416,7 +446,13 @@
         revTimestamp = "2026-01-14T14:36:47Z";
         sha256 = "23795aecd4985a450a312e1c9df49f953d606ff632def2e2190c32549acff03d";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/liquid-fixpoint-0.9.6.3.5-r1-023f2ab8e22953878467fae75e57f1d9e5ce40bc6faa31288031822415cf8922.nix;
+        revNum = 1;
+        revTimestamp = "2026-12-01T10:52:41Z";
+        sha256 = "023f2ab8e22953878467fae75e57f1d9e5ce40bc6faa31288031822415cf8922";
+      };
+      default = "r1";
     };
   };
   "0.9.6.3.6" = {
@@ -428,7 +464,13 @@
         revTimestamp = "2026-05-06T16:24:11Z";
         sha256 = "8d6e2add4bc0bdb483df069482addcc4fdeda8296731442172c6f0fd8a5b514a";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/liquid-fixpoint-0.9.6.3.6-r1-e6a05e0c7a0c4924c72d2818fbc2180b5209b4065c549f9990cb183730864475.nix;
+        revNum = 1;
+        revTimestamp = "2026-12-01T10:52:01Z";
+        sha256 = "e6a05e0c7a0c4924c72d2818fbc2180b5209b4065c549f9990cb183730864475";
+      };
+      default = "r1";
     };
   };
   "0.9.6.3.7" = {
@@ -439,6 +481,24 @@
         revNum = 0;
         revTimestamp = "2026-06-04T19:09:01Z";
         sha256 = "c4be6c799112d47798a57bc9b1dd197f4a8038ce6d060bb766cdca9693e54954";
+      };
+      r1 = {
+        nix = import ../hackage/liquid-fixpoint-0.9.6.3.7-r1-045b54706f54d4c208ba79b44e3344362c22c6e49b7b9c4c04a4474776797b35.nix;
+        revNum = 1;
+        revTimestamp = "2026-12-01T10:51:11Z";
+        sha256 = "045b54706f54d4c208ba79b44e3344362c22c6e49b7b9c4c04a4474776797b35";
+      };
+      default = "r1";
+    };
+  };
+  "0.9.6.3.8" = {
+    sha256 = "8b8732c3b3f4216bbf45a8af392a4c58312abaa120d6b008ad36ffb3835e52b5";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/liquid-fixpoint-0.9.6.3.8-r0-aa1030c7330c4849fdf20653542664e29bf130ad466749c5c78ea509d871bee4.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-01T18:18:31Z";
+        sha256 = "aa1030c7330c4849fdf20653542664e29bf130ad466749c5c78ea509d871bee4";
       };
       default = "r0";
     };

@@ -71,4 +71,16 @@
       default = "r0";
     };
   };
+  "0.3.0.0" = {
+    sha256 = "5bdd43a5e39a51fdc49c67fd58f8a413933cf9957fdd88c7718ce621497d0066";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/megaparsec-utils-0.3.0.0-r0-05329b8adcc9b46d8f254aa05d7d7402bf8b9e6d223bac3c152a5b9201af4ae0.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-01T16:43:33Z";
+        sha256 = "05329b8adcc9b46d8f254aa05d7d7402bf8b9e6d223bac3c152a5b9201af4ae0";
+      };
+      default = "r0";
+    };
+  };
 }

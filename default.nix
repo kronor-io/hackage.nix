@@ -2564,6 +2564,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "baikai-claude" = import ./nix/baikai-claude.nix;
   "baikai-effectful" = import ./nix/baikai-effectful.nix;
   "baikai-kit" = import ./nix/baikai-kit.nix;
+  "baikai-mcp" = import ./nix/baikai-mcp.nix;
   "baikai-openai" = import ./nix/baikai-openai.nix;
   "baikai-trace-otel" = import ./nix/baikai-trace-otel.nix;
   "baikai-typesafe" = import ./nix/baikai-typesafe.nix;
@@ -9847,6 +9848,8 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "input-parsers" = import ./nix/input-parsers.nix;
   "inquire" = import ./nix/inquire.nix;
   "insert-ordered-containers" = import ./nix/insert-ordered-containers.nix;
+  "insert-ordered-containers-lens" = import ./nix/insert-ordered-containers-lens.nix;
+  "insert-ordered-containers-optics" = import ./nix/insert-ordered-containers-optics.nix;
   "inserts" = import ./nix/inserts.nix;
   "inspection-proxy" = import ./nix/inspection-proxy.nix;
   "inspection-testing" = import ./nix/inspection-testing.nix;

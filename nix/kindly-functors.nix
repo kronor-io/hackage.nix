@@ -32,7 +32,19 @@
         revTimestamp = "2026-07-27T15:08:37Z";
         sha256 = "f15ed4a750699fe4ebec6b8a8e7423010f97ceb05be12b23cf5f4397a46b2c9a";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/kindly-functors-0.2.0.0-r1-f913ee6c696e007fbf120d7c893eb9a54e7a026e42187064a0578ffcb7091805.nix;
+        revNum = 1;
+        revTimestamp = "2026-12-01T06:56:07Z";
+        sha256 = "f913ee6c696e007fbf120d7c893eb9a54e7a026e42187064a0578ffcb7091805";
+      };
+      r2 = {
+        nix = import ../hackage/kindly-functors-0.2.0.0-r2-e08b986bdc22fdaf1c0554f8a0f559bc59d05992453dc6bc2be917b5918163fd.nix;
+        revNum = 2;
+        revTimestamp = "2026-12-01T07:37:35Z";
+        sha256 = "e08b986bdc22fdaf1c0554f8a0f559bc59d05992453dc6bc2be917b5918163fd";
+      };
+      default = "r2";
     };
   };
 }
