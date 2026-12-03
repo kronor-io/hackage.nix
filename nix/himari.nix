@@ -263,4 +263,16 @@
       default = "r0";
     };
   };
+  "1.1.6.4" = {
+    sha256 = "c16930c30fbfa3406e36c9b3abd5e77b503121c207c37de3b8f4f1771aa879ef";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/himari-1.1.6.4-r0-e569e5d2721cc5b3e72388c1dccfe01ebf141c12daffb567cca3f46fada5d3cd.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-02T14:20:36Z";
+        sha256 = "e569e5d2721cc5b3e72388c1dccfe01ebf141c12daffb567cca3f46fada5d3cd";
+      };
+      default = "r0";
+    };
+  };
 }
