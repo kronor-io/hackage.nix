@@ -11,4 +11,16 @@
       default = "r0";
     };
   };
+  "0.0.0.1" = {
+    sha256 = "05c47c5db8c096591353294bbc44393008e87eb2025fb3ff961da418a867e3dc";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/sydtest-hedis-0.0.0.1-r0-d0f92319bfae5a299d68246b3bc5d7367c7a6e44e290174e4f462c3e24fbac4b.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-04T14:36:27Z";
+        sha256 = "d0f92319bfae5a299d68246b3bc5d7367c7a6e44e290174e4f462c3e24fbac4b";
+      };
+      default = "r0";
+    };
+  };
 }

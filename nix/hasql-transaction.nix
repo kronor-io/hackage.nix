@@ -539,4 +539,16 @@
       default = "r0";
     };
   };
+  "1.2.3.3" = {
+    sha256 = "e8845e8d588c1d897463bacf29a9bc2d963fcd58854518215f4b5da7f2b53327";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hasql-transaction-1.2.3.3-r0-c406a0faa0d0dee51071c041eb82747d0491a150480d899d53b87d2c690a31e2.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-04T10:18:53Z";
+        sha256 = "c406a0faa0d0dee51071c041eb82747d0491a150480d899d53b87d2c690a31e2";
+      };
+      default = "r0";
+    };
+  };
 }

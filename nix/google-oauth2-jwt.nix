@@ -188,7 +188,13 @@
         revTimestamp = "2026-05-12T07:16:19Z";
         sha256 = "5ca41b602e922a43113cb0470f50cecde4830d530af92998007600fcdcf3b932";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/google-oauth2-jwt-0.3.3.3-r1-4426d3a9f66eba3657249556842d2e3c3faa5c39064376fd379d4de6a5d9e74b.nix;
+        revNum = 1;
+        revTimestamp = "2026-12-04T15:30:16Z";
+        sha256 = "4426d3a9f66eba3657249556842d2e3c3faa5c39064376fd379d4de6a5d9e74b";
+      };
+      default = "r1";
     };
   };
 }

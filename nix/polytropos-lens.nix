@@ -23,4 +23,16 @@
       default = "r0";
     };
   };
+  "0.1.0.4" = {
+    sha256 = "c01afe7682256bb602a6045f85bbe8e83b614e331b1f916ce918472a3067f941";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/polytropos-lens-0.1.0.4-r0-73973bdc72ce00139a6e1a32d8714208ad293aa0f07fc628e8d216f85a595077.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-04T03:10:39Z";
+        sha256 = "73973bdc72ce00139a6e1a32d8714208ad293aa0f07fc628e8d216f85a595077";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -2356,6 +2356,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "atelier-monitoring" = import ./nix/atelier-monitoring.nix;
   "atelier-prelude" = import ./nix/atelier-prelude.nix;
   "atelier-testing" = import ./nix/atelier-testing.nix;
+  "atelier-typed-process" = import ./nix/atelier-typed-process.nix;
   "aterm" = import ./nix/aterm.nix;
   "aterm-utils" = import ./nix/aterm-utils.nix;
   "atl" = import ./nix/atl.nix;
@@ -4550,6 +4551,9 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "cursedcsv" = import ./nix/cursedcsv.nix;
   "cursor" = import ./nix/cursor.nix;
   "cursor-brick" = import ./nix/cursor-brick.nix;
+  "cursor-dirforest" = import ./nix/cursor-dirforest.nix;
+  "cursor-dirforest-brick" = import ./nix/cursor-dirforest-brick.nix;
+  "cursor-dirforest-gen" = import ./nix/cursor-dirforest-gen.nix;
   "cursor-fuzzy-time" = import ./nix/cursor-fuzzy-time.nix;
   "cursor-fuzzy-time-gen" = import ./nix/cursor-fuzzy-time-gen.nix;
   "cursor-gen" = import ./nix/cursor-gen.nix;
@@ -4576,6 +4580,9 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "daemonize-doublefork" = import ./nix/daemonize-doublefork.nix;
   "daemons" = import ./nix/daemons.nix;
   "dag" = import ./nix/dag.nix;
+  "dag-migrations" = import ./nix/dag-migrations.nix;
+  "dag-migrations-conformance" = import ./nix/dag-migrations-conformance.nix;
+  "dag-migrations-postgresql-simple" = import ./nix/dag-migrations-postgresql-simple.nix;
   "dahdit" = import ./nix/dahdit.nix;
   "dahdit-audio" = import ./nix/dahdit-audio.nix;
   "dahdit-midi" = import ./nix/dahdit-midi.nix;
@@ -14130,6 +14137,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "prometheus" = import ./nix/prometheus.nix;
   "prometheus-client" = import ./nix/prometheus-client.nix;
   "prometheus-effect" = import ./nix/prometheus-effect.nix;
+  "prometheus-ghc-stats" = import ./nix/prometheus-ghc-stats.nix;
   "prometheus-metrics-ghc" = import ./nix/prometheus-metrics-ghc.nix;
   "prometheus-proc" = import ./nix/prometheus-proc.nix;
   "prometheus-wai" = import ./nix/prometheus-wai.nix;
@@ -14457,6 +14465,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "raft" = import ./nix/raft.nix;
   "raft-consensus" = import ./nix/raft-consensus.nix;
   "raft-consensus-distributed-process" = import ./nix/raft-consensus-distributed-process.nix;
+  "raft-consensus-serialise-instances" = import ./nix/raft-consensus-serialise-instances.nix;
   "raft-consensus-wal" = import ./nix/raft-consensus-wal.nix;
   "rail-compiler-editor" = import ./nix/rail-compiler-editor.nix;
   "railroad" = import ./nix/railroad.nix;
@@ -17490,6 +17499,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "template-haskell-lift" = import ./nix/template-haskell-lift.nix;
   "template-haskell-optics" = import ./nix/template-haskell-optics.nix;
   "template-haskell-quasiquoter" = import ./nix/template-haskell-quasiquoter.nix;
+  "template-haskell-reload" = import ./nix/template-haskell-reload.nix;
   "template-haskell-util" = import ./nix/template-haskell-util.nix;
   "template-hsml" = import ./nix/template-hsml.nix;
   "template-toolkit" = import ./nix/template-toolkit.nix;
@@ -19026,6 +19036,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "waterfall-cad" = import ./nix/waterfall-cad.nix;
   "waterfall-cad-examples" = import ./nix/waterfall-cad-examples.nix;
   "waterfall-cad-svg" = import ./nix/waterfall-cad-svg.nix;
+  "wav" = import ./nix/wav.nix;
   "wavconvert" = import ./nix/wavconvert.nix;
   "wave" = import ./nix/wave.nix;
   "wavefront" = import ./nix/wavefront.nix;

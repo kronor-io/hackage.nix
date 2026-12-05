@@ -68,7 +68,13 @@
         revTimestamp = "2026-11-20T14:17:23Z";
         sha256 = "4387a763ad63b79913cf60b5f4e2ba5c115b6d58fa96ae8d6df4e3d9526d44a7";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/reflex-0.10.0.0-r1-dbb5628a7244a5ab676e4121c1f6d56d21b430823ab7674c9747524823aeb839.nix;
+        revNum = 1;
+        revTimestamp = "2026-12-04T21:15:07Z";
+        sha256 = "dbb5628a7244a5ab676e4121c1f6d56d21b430823ab7674c9747524823aeb839";
+      };
+      default = "r1";
     };
   };
   "0.2" = {
@@ -662,7 +668,13 @@
         revTimestamp = "2026-07-02T14:24:03Z";
         sha256 = "f0ad2bf16ac6a216e7377b8309f78c697eba55e3d2d6e23c852e8594866078ee";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/reflex-0.9.4.1-r1-bf68784caaf5caa943695834666e6a112ea98cee202d59062d7b38aafcb88e16.nix;
+        revNum = 1;
+        revTimestamp = "2026-12-04T21:15:06Z";
+        sha256 = "bf68784caaf5caa943695834666e6a112ea98cee202d59062d7b38aafcb88e16";
+      };
+      default = "r1";
     };
   };
 }

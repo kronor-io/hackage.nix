@@ -59,4 +59,16 @@
       default = "r0";
     };
   };
+  "0.2.0.2" = {
+    sha256 = "0dfe23a97eac0b3373790846eb3066a7087a3c0851416161bd0ddcc47518c040";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/prometheus-wai-0.2.0.2-r0-c9374428d1a4de23bafd8d674ac13b885ca1bde8c320d807ccf3c806d8f3aff8.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-04T14:25:42Z";
+        sha256 = "c9374428d1a4de23bafd8d674ac13b885ca1bde8c320d807ccf3c806d8f3aff8";
+      };
+      default = "r0";
+    };
+  };
 }

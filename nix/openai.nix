@@ -191,4 +191,16 @@
       default = "r0";
     };
   };
+  "3.0.0" = {
+    sha256 = "72ad4657ae519a231c17f8bd01413c209bf685fd6c1f3cdcef38a655cae410c3";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/openai-3.0.0-r0-da8d6a95e65f992d9d73229c879ccb5eee320492d58c84afd4f92e8be6908af1.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-04T18:12:51Z";
+        sha256 = "da8d6a95e65f992d9d73229c879ccb5eee320492d58c84afd4f92e8be6908af1";
+      };
+      default = "r0";
+    };
+  };
 }
