@@ -176,7 +176,13 @@
         revTimestamp = "2026-04-30T12:47:25Z";
         sha256 = "f9565d543c60d9275fe2d5da491bd1af447ae2d25ce995e09c25b3ed05a5aa92";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/yaya-hedgehog-1.0.0.0-r1-e0da19db474486a11bce9d7b31aa8f9c7fbecc870df516bad42af3f9c99b3dd0.nix;
+        revNum = 1;
+        revTimestamp = "2026-12-05T19:17:48Z";
+        sha256 = "e0da19db474486a11bce9d7b31aa8f9c7fbecc870df516bad42af3f9c99b3dd0";
+      };
+      default = "r1";
     };
   };
 }

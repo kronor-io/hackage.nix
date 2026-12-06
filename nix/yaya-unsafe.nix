@@ -188,7 +188,13 @@
         revTimestamp = "2026-05-03T05:19:29Z";
         sha256 = "557d48722b4d3ad34c02be27a280283c58576da3688bab7c60d0f14f4ec5e4c1";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/yaya-unsafe-1.0.0.1-r1-9031eaec4994ed72d6644adced0f61b65136ab5c69bfd0225c8a0142590aef4c.nix;
+        revNum = 1;
+        revTimestamp = "2026-12-05T19:17:49Z";
+        sha256 = "9031eaec4994ed72d6644adced0f61b65136ab5c69bfd0225c8a0142590aef4c";
+      };
+      default = "r1";
     };
   };
 }

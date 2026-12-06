@@ -47,4 +47,16 @@
       default = "r0";
     };
   };
+  "0.1.3.0" = {
+    sha256 = "3795238bb407029af02b62eaad7e03e3cacc9eeec83b3439dce624df4e7ef0dc";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/keid-frp-banana-0.1.3.0-r0-7b32521a62921b5ff766038e02b68f7d9c79856155e7aec3a8526ab4a2db5260.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-05T22:38:18Z";
+        sha256 = "7b32521a62921b5ff766038e02b68f7d9c79856155e7aec3a8526ab4a2db5260";
+      };
+      default = "r0";
+    };
+  };
 }

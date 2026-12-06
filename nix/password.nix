@@ -272,7 +272,13 @@
         revTimestamp = "2026-11-15T23:18:36Z";
         sha256 = "3ef4eeeac397e7b6629d26524ebcedecb43034af2f4e66b6af2cb3fe42854c75";
       };
-      default = "r1";
+      r2 = {
+        nix = import ../hackage/password-3.1.1.0-r2-9741def862c62c2de1587ccf10d8049b2aa5e685aba97c8edb55a2bab21b68ac.nix;
+        revNum = 2;
+        revTimestamp = "2026-12-05T13:00:59Z";
+        sha256 = "9741def862c62c2de1587ccf10d8049b2aa5e685aba97c8edb55a2bab21b68ac";
+      };
+      default = "r2";
     };
   };
 }
