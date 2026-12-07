@@ -11,4 +11,16 @@
       default = "r0";
     };
   };
+  "0.1.0.1" = {
+    sha256 = "2894161361dee02375b89fc76e1e1fc0d022f163517d1282212ae7783deba08b";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/mischief-input-0.1.0.1-r0-31abfc9e640f110ec19d43df25204b3351709f6f9f2545f1463f9e1c83069a59.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-06T20:54:32Z";
+        sha256 = "31abfc9e640f110ec19d43df25204b3351709f6f9f2545f1463f9e1c83069a59";
+      };
+      default = "r0";
+    };
+  };
 }

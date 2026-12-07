@@ -1,0 +1,14 @@
+{
+  "0.1.0.0" = {
+    sha256 = "b409d40178083b432131330ecc9639a4248206903ff8baed099d6bff1945d7d9";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/effectful-wayland-0.1.0.0-r0-ecabc51c20093029f1c18893a259a585a85e5aa196331660a32762758e3846e3.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-06T13:59:57Z";
+        sha256 = "ecabc51c20093029f1c18893a259a585a85e5aa196331660a32762758e3846e3";
+      };
+      default = "r0";
+    };
+  };
+}

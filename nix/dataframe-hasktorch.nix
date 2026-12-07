@@ -137,4 +137,16 @@
       default = "r0";
     };
   };
+  "0.4.0.4" = {
+    sha256 = "22bdb6ad553cd936f43a620e7a2cb7bada8a25dfd5575dc080be4ee231c0a80b";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/dataframe-hasktorch-0.4.0.4-r0-244df5024151188eb418a1dc9cd7680c87eb1a7624ddfa4ae53c3063e32cae5c.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-06T19:55:20Z";
+        sha256 = "244df5024151188eb418a1dc9cd7680c87eb1a7624ddfa4ae53c3063e32cae5c";
+      };
+      default = "r0";
+    };
+  };
 }

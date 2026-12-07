@@ -71,4 +71,16 @@
       default = "r0";
     };
   };
+  "0.3.0.0" = {
+    sha256 = "75359a19f73441e94574d0922739b7e6811dbb6455d8d4ab54f57f89b5bcb9b8";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/mischief-ecs-0.3.0.0-r0-555a443e1b2046e44f4924238c64e54beaa35168109fc2d5b438270de67d1350.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-06T20:51:42Z";
+        sha256 = "555a443e1b2046e44f4924238c64e54beaa35168109fc2d5b438270de67d1350";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -404,7 +404,13 @@
         revTimestamp = "2025-01-27T17:43:41Z";
         sha256 = "f3cb517d8c6b85728b0552dc80780c878d2e4b3baf157b1e9af05ed1bf15bc6e";
       };
-      default = "r1";
+      r2 = {
+        nix = import ../hackage/gi-gtksource-5.0.2-r2-ed731590bed4a383ebf8677f3db68b0428284bf7f0ac327939af47199f2758df.nix;
+        revNum = 2;
+        revTimestamp = "2026-12-06T22:34:56Z";
+        sha256 = "ed731590bed4a383ebf8677f3db68b0428284bf7f0ac327939af47199f2758df";
+      };
+      default = "r2";
     };
   };
 }

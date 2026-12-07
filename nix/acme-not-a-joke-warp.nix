@@ -8,7 +8,13 @@
         revTimestamp = "2026-10-23T06:57:58Z";
         sha256 = "d6927ab67fc67973bea1b50579f6336d5ef342461d5f5a39fe15e882147887ee";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/acme-not-a-joke-warp-0.1.0.0-r1-b11160c8ff70164596824a704668a20d2cbc94a0a786ed4f9b92c97d2834ee4d.nix;
+        revNum = 1;
+        revTimestamp = "2026-12-06T22:31:48Z";
+        sha256 = "b11160c8ff70164596824a704668a20d2cbc94a0a786ed4f9b92c97d2834ee4d";
+      };
+      default = "r1";
     };
   };
 }

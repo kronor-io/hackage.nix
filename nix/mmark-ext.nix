@@ -254,7 +254,13 @@
         revTimestamp = "2026-09-14T15:35:23Z";
         sha256 = "11ad4cfb7bad867b59c055daf92a29722d6cea989aeb77d46ceec4cd706d55a3";
       };
-      default = "r1";
+      r2 = {
+        nix = import ../hackage/mmark-ext-0.3.0.0-r2-0254ef4c58efaae70f077b3e317bc1074a3c1d40f2d3e0718086597f1236e7f2.nix;
+        revNum = 2;
+        revTimestamp = "2026-12-06T09:25:44Z";
+        sha256 = "0254ef4c58efaae70f077b3e317bc1074a3c1d40f2d3e0718086597f1236e7f2";
+      };
+      default = "r2";
     };
   };
 }

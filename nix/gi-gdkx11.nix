@@ -284,7 +284,13 @@
         revTimestamp = "2025-01-27T17:44:33Z";
         sha256 = "d9a4855975ec695009e9e07d970bc05a294e76ab3a67f424eec8d3c2ea22d9ca";
       };
-      default = "r1";
+      r2 = {
+        nix = import ../hackage/gi-gdkx11-4.0.9-r2-915e945833a9d06b673b3084dfe87aeae0808017f419077c98bbcca5f1cce288.nix;
+        revNum = 2;
+        revTimestamp = "2026-12-06T22:34:11Z";
+        sha256 = "915e945833a9d06b673b3084dfe87aeae0808017f419077c98bbcca5f1cce288";
+      };
+      default = "r2";
     };
   };
 }
