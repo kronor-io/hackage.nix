@@ -8,7 +8,13 @@
         revTimestamp = "2026-09-30T14:48:58Z";
         sha256 = "4666f3fbdd4cb23368eaa552f127ef61b63ead6d8fa7fb3c0eafa460c51ad40c";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/prodapi-core-0.1.0.0-r1-06f549fe9fb31289fb58ccfa0ab19fbb867d8543f821892aa4eff814c80305ce.nix;
+        revNum = 1;
+        revTimestamp = "2026-12-07T00:35:00Z";
+        sha256 = "06f549fe9fb31289fb58ccfa0ab19fbb867d8543f821892aa4eff814c80305ce";
+      };
+      default = "r1";
     };
   };
 }

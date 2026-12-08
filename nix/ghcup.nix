@@ -407,4 +407,16 @@
       default = "r0";
     };
   };
+  "0.2.7.1" = {
+    sha256 = "6938329d3a268876accc645da5d6924748c6f438df3c817eef6fe09ea500fcfe";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/ghcup-0.2.7.1-r0-66c6d039f518544f46d9d9cd9126726d1fe5e225d1ba4bd9880f62e4085503db.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-07T02:43:35Z";
+        sha256 = "66c6d039f518544f46d9d9cd9126726d1fe5e225d1ba4bd9880f62e4085503db";
+      };
+      default = "r0";
+    };
+  };
 }

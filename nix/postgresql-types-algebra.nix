@@ -47,4 +47,16 @@
       default = "r0";
     };
   };
+  "0.4" = {
+    sha256 = "4b83a3633fc03652214eafd4e7be08f37933f9bb466e6a4870dd708d1e0e249a";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/postgresql-types-algebra-0.4-r0-0b0f1ac212fc3dabc155e84b481e1bbc6b7b4c7e090d7f812ee6c6f2d4294544.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-07T21:11:51Z";
+        sha256 = "0b0f1ac212fc3dabc155e84b481e1bbc6b7b4c7e090d7f812ee6c6f2d4294544";
+      };
+      default = "r0";
+    };
+  };
 }

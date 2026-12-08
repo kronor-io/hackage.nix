@@ -11,4 +11,16 @@
       default = "r0";
     };
   };
+  "0.1.1.1" = {
+    sha256 = "778c32d738e2ca235eeaf88059f138739acfb39cbbb673afc8a1c3a66cf44b13";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/tavro-0.1.1.1-r0-cae25df708d15ab61271d8567ce80518ea0bcf860b3aef531483a76494474503.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-07T07:49:29Z";
+        sha256 = "cae25df708d15ab61271d8567ce80518ea0bcf860b3aef531483a76494474503";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -860,7 +860,13 @@
         revTimestamp = "2026-09-08T08:55:43Z";
         sha256 = "a191d2fd3967a70f6cd15c2e9b81925c0342963efa8d1f6804d49dc3382e87f8";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/hedis-0.16.4-r1-c20683d22eaba072925e76c297cda8b476ffdc38a17c626114ac39c47fcbcd85.nix;
+        revNum = 1;
+        revTimestamp = "2026-12-07T10:31:22Z";
+        sha256 = "c20683d22eaba072925e76c297cda8b476ffdc38a17c626114ac39c47fcbcd85";
+      };
+      default = "r1";
     };
   };
   "0.2" = {
