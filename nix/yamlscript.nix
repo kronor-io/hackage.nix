@@ -455,4 +455,16 @@
       default = "r0";
     };
   };
+  "0.3.9.0" = {
+    sha256 = "faccc9d3e4be1e305c07bdf51d91a227c693f1c948a56ed1f56c79355dfdac27";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/yamlscript-0.3.9.0-r0-32fa502aa0aea3d28ce881476407f40c4851924fe0c554f5563b88ce684eabfd.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-08T03:45:17Z";
+        sha256 = "32fa502aa0aea3d28ce881476407f40c4851924fe0c554f5563b88ce684eabfd";
+      };
+      default = "r0";
+    };
+  };
 }

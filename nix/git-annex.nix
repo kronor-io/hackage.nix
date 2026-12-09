@@ -767,6 +767,18 @@
       default = "r0";
     };
   };
+  "10.20261108" = {
+    sha256 = "1f47f043763b451544b1360e5fc3402f15609937de55bceeae1ef28609f017a9";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/git-annex-10.20261108-r0-055db635a4090b126acafa5725a13b9ebb8176082cb4285008b6a3bf2c49fbe2.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-08T19:38:55Z";
+        sha256 = "055db635a4090b126acafa5725a13b9ebb8176082cb4285008b6a3bf2c49fbe2";
+      };
+      default = "r0";
+    };
+  };
   "10.20261113" = {
     sha256 = "af4add021bac4e9e9bc3087529837bb2291509dd1aae116b5dec754b36ebdf6b";
     revisions = {
@@ -775,6 +787,18 @@
         revNum = 0;
         revTimestamp = "2026-11-13T18:09:53Z";
         sha256 = "f902cd254c164fb2b1bf8d661e9f89c8672204ab2e4f1ed7c59a199f142380ca";
+      };
+      default = "r0";
+    };
+  };
+  "10.20261208" = {
+    sha256 = "1eecba2d7acee133a674a1bb6354fb21e61d552547650f0eae21816f06fcbd7d";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/git-annex-10.20261208-r0-c3624fc7e4ba32392121e1fd33693c9180da7f6e48ca2c3937aaa2257a7a0b1a.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-08T20:37:20Z";
+        sha256 = "c3624fc7e4ba32392121e1fd33693c9180da7f6e48ca2c3937aaa2257a7a0b1a";
       };
       default = "r0";
     };

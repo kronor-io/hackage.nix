@@ -2354,7 +2354,9 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "asynchronous-exceptions" = import ./nix/asynchronous-exceptions.nix;
   "atelier-core" = import ./nix/atelier-core.nix;
   "atelier-db" = import ./nix/atelier-db.nix;
+  "atelier-filesystem" = import ./nix/atelier-filesystem.nix;
   "atelier-monitoring" = import ./nix/atelier-monitoring.nix;
+  "atelier-path" = import ./nix/atelier-path.nix;
   "atelier-prelude" = import ./nix/atelier-prelude.nix;
   "atelier-testing" = import ./nix/atelier-testing.nix;
   "atelier-typed-process" = import ./nix/atelier-typed-process.nix;
@@ -13334,6 +13336,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "persistent-map" = import ./nix/persistent-map.nix;
   "persistent-migration" = import ./nix/persistent-migration.nix;
   "persistent-mongoDB" = import ./nix/persistent-mongo_D_B.nix;
+  "persistent-mssql" = import ./nix/persistent-mssql.nix;
   "persistent-mtl" = import ./nix/persistent-mtl.nix;
   "persistent-mysql" = import ./nix/persistent-mysql.nix;
   "persistent-mysql-haskell" = import ./nix/persistent-mysql-haskell.nix;
