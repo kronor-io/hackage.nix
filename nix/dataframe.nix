@@ -890,7 +890,13 @@
         revTimestamp = "2026-12-06T19:55:23Z";
         sha256 = "21e53b86610ebdb7c68eb85420ce43322c9b1d771a724b47e14a461445c06b47";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/dataframe-3.9.0.0-r1-d9782b58a49127f86dfb31bd1a0ed76b4bdf6641299c2f4f7cf47be382ad92be.nix;
+        revNum = 1;
+        revTimestamp = "2026-12-09T04:38:45Z";
+        sha256 = "d9782b58a49127f86dfb31bd1a0ed76b4bdf6641299c2f4f7cf47be382ad92be";
+      };
+      default = "r1";
     };
   };
 }
