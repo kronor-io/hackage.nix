@@ -392,7 +392,13 @@
         revTimestamp = "2026-11-12T04:10:49Z";
         sha256 = "7204a380b7dbba5d804a38e0258258fc905ccfd946e4012ef687fecd18361e4a";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/pandoc-lua-engine-0.5.4.3-r1-17acd895cd8d6f818764c641ab6ac870c230c4414d678cd34caa9b94af4085fd.nix;
+        revNum = 1;
+        revTimestamp = "2026-12-10T07:26:53Z";
+        sha256 = "17acd895cd8d6f818764c641ab6ac870c230c4414d678cd34caa9b94af4085fd";
+      };
+      default = "r1";
     };
   };
 }

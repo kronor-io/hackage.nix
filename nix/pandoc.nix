@@ -3152,7 +3152,13 @@
         revTimestamp = "2026-11-12T04:10:25Z";
         sha256 = "13367c679410f5e38f99c4ab2cef51f2ccdd039c74e07813e0f93f03f52a766b";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/pandoc-3.14-r1-1e1b5b4b961a9c4c793a2ca29aaf08b55d3043cf8d446fc58787c023dcfcf9dc.nix;
+        revNum = 1;
+        revTimestamp = "2026-12-10T07:26:10Z";
+        sha256 = "1e1b5b4b961a9c4c793a2ca29aaf08b55d3043cf8d446fc58787c023dcfcf9dc";
+      };
+      default = "r1";
     };
   };
   "3.2" = {

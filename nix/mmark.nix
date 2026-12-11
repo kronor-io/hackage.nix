@@ -599,4 +599,16 @@
       default = "r0";
     };
   };
+  "0.1.0.1" = {
+    sha256 = "c174721e27222a315d7dd213fe8183047728036cd78babfbe80ca302424a045e";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/mmark-0.1.0.1-r0-c915c67b170937f71d165e212f7896b600224a8965a70f8178cf0ae3508c7f75.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-10T16:03:12Z";
+        sha256 = "c915c67b170937f71d165e212f7896b600224a8965a70f8178cf0ae3508c7f75";
+      };
+      default = "r0";
+    };
+  };
 }

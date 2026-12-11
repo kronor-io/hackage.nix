@@ -719,4 +719,16 @@
       default = "r0";
     };
   };
+  "4.0.1" = {
+    sha256 = "aacdb2c233ba3e5afe0faf06bdcfece69fe08ddaee2ecabb319504966d9b88c5";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/req-4.0.1-r0-f3d78090950c83295c8b6f3191fa9827401a04df477ff9ca127591293827a81c.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-10T15:38:09Z";
+        sha256 = "f3d78090950c83295c8b6f3191fa9827401a04df477ff9ca127591293827a81c";
+      };
+      default = "r0";
+    };
+  };
 }

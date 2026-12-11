@@ -92,7 +92,13 @@
         revTimestamp = "2026-06-22T15:50:52Z";
         sha256 = "6a9653e9b51624409cf0cbf88d3c9d3d94d15cd9c9cec6879485c5164743c2e5";
       };
-      default = "r2";
+      r3 = {
+        nix = import ../hackage/inf-backprop-0.2.0.2-r3-b25790d73159c5d8b60a940e7021fd824169131581ef0563f13ece306d000dc5.nix;
+        revNum = 3;
+        revTimestamp = "2026-12-10T22:53:30Z";
+        sha256 = "b25790d73159c5d8b60a940e7021fd824169131581ef0563f13ece306d000dc5";
+      };
+      default = "r3";
     };
   };
 }

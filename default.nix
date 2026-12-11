@@ -19851,6 +19851,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "zsdd" = import ./nix/zsdd.nix;
   "zsh-battery" = import ./nix/zsh-battery.nix;
   "zstd" = import ./nix/zstd.nix;
+  "zstd-hs" = import ./nix/zstd-hs.nix;
   "zsyntax" = import ./nix/zsyntax.nix;
   "ztail" = import ./nix/ztail.nix;
   "ztar" = import ./nix/ztar.nix;

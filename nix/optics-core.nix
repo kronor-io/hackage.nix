@@ -119,4 +119,16 @@
       default = "r0";
     };
   };
+  "0.5" = {
+    sha256 = "e107cba0ded5f06ce67c838b78ab0661b7b56b68c9159f6104fcd59069709f35";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/optics-core-0.5-r0-994bf49bc64f27159ef03f7471ff0cde48211e5964900ef855347237037fc1f7.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-10T12:43:23Z";
+        sha256 = "994bf49bc64f27159ef03f7471ff0cde48211e5964900ef855347237037fc1f7";
+      };
+      default = "r0";
+    };
+  };
 }
