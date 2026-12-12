@@ -98,7 +98,13 @@
         revTimestamp = "2025-06-17T18:47:42Z";
         sha256 = "47c044ade185e59433ec301fd3d85c7a1b9709cc752daf8b6388c9190aa618aa";
       };
-      default = "r3";
+      r4 = {
+        nix = import ../hackage/cborg-0.2.10.0-r4-d6cf58620cb8c22a1d80dc1af59381a4253488b08219ea6fea345c0052d8391d.nix;
+        revNum = 4;
+        revTimestamp = "2026-12-11T17:15:47Z";
+        sha256 = "d6cf58620cb8c22a1d80dc1af59381a4253488b08219ea6fea345c0052d8391d";
+      };
+      default = "r4";
     };
   };
   "0.2.2.0" = {
@@ -303,6 +309,18 @@
         sha256 = "9a3b441f8cf7e1696cad474ce5f98cbe2260ff0ab9564ea89151201572d53a3a";
       };
       default = "r1";
+    };
+  };
+  "0.3.0.0" = {
+    sha256 = "9daecf799ba04bf678711c377e2c2d107eda16fed4c57e0e59323e1458dc1153";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/cborg-0.3.0.0-r0-9fe5c41a60a6ebb7a721c27ffe18afdb85042600296cb4c5f61c9ea6c88ccc0e.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-11T17:40:57Z";
+        sha256 = "9fe5c41a60a6ebb7a721c27ffe18afdb85042600296cb4c5f61c9ea6c88ccc0e";
+      };
+      default = "r0";
     };
   };
 }

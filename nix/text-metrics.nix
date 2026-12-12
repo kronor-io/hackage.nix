@@ -131,4 +131,16 @@
       default = "r1";
     };
   };
+  "1.0.0" = {
+    sha256 = "e48fe53cc630da870e9f09fa369a19ab74acea892ba4223c12c66926ec380920";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/text-metrics-1.0.0-r0-002b022bc3d386f9186e542cae09a5fd68db522f567811bd42170cad6f94df30.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-11T10:29:16Z";
+        sha256 = "002b022bc3d386f9186e542cae09a5fd68db522f567811bd42170cad6f94df30";
+      };
+      default = "r0";
+    };
+  };
 }

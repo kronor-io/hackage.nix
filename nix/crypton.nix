@@ -314,7 +314,13 @@
         revTimestamp = "2026-12-10T06:25:23Z";
         sha256 = "42199eb33a2101480a0ba2f2a437d741acd26379ea7db4eac50cda13f5d7499c";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/crypton-2.1.13-r1-c6178251001d2e4aacdc0a118f587c7356b6268ef8b197d170205ed3d3781f3b.nix;
+        revNum = 1;
+        revTimestamp = "2026-12-11T00:25:40Z";
+        sha256 = "c6178251001d2e4aacdc0a118f587c7356b6268ef8b197d170205ed3d3781f3b";
+      };
+      default = "r1";
     };
   };
   "2.1.2" = {

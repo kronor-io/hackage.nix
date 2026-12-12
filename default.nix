@@ -1617,6 +1617,8 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "aihc-cabal-syntax" = import ./nix/aihc-cabal-syntax.nix;
   "aihc-cpp" = import ./nix/aihc-cpp.nix;
   "aihc-parser" = import ./nix/aihc-parser.nix;
+  "aihc-resolve" = import ./nix/aihc-resolve.nix;
+  "aihc-tc" = import ./nix/aihc-tc.nix;
   "aip" = import ./nix/aip.nix;
   "aip-version" = import ./nix/aip-version.nix;
   "air" = import ./nix/air.nix;
@@ -8243,6 +8245,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "hasqlator-mysql" = import ./nix/hasqlator-mysql.nix;
   "hasqly-mysql" = import ./nix/hasqly-mysql.nix;
   "hasquant" = import ./nix/hasquant.nix;
+  "hasskey" = import ./nix/hasskey.nix;
   "hastache" = import ./nix/hastache.nix;
   "hastache-aeson" = import ./nix/hastache-aeson.nix;
   "haste" = import ./nix/haste.nix;
@@ -9151,6 +9154,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "hsgsom" = import ./nix/hsgsom.nix;
   "hsgtd" = import ./nix/hsgtd.nix;
   "hsharc" = import ./nix/hsharc.nix;
+  "hshell" = import ./nix/hshell.nix;
   "hsignal" = import ./nix/hsignal.nix;
   "hsilop" = import ./nix/hsilop.nix;
   "hsimport" = import ./nix/hsimport.nix;
@@ -9841,6 +9845,8 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "indigo" = import ./nix/indigo.nix;
   "inf-backprop" = import ./nix/inf-backprop.nix;
   "inf-interval" = import ./nix/inf-interval.nix;
+  "infector" = import ./nix/infector.nix;
+  "infector-plugin" = import ./nix/infector-plugin.nix;
   "infer-license" = import ./nix/infer-license.nix;
   "infer-upstream" = import ./nix/infer-upstream.nix;
   "infernal" = import ./nix/infernal.nix;
@@ -13494,6 +13500,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "pinboard" = import ./nix/pinboard.nix;
   "pinboard-notes-backup" = import ./nix/pinboard-notes-backup.nix;
   "pinch" = import ./nix/pinch.nix;
+  "pinch-core" = import ./nix/pinch-core.nix;
   "pinch-gen" = import ./nix/pinch-gen.nix;
   "pinchot" = import ./nix/pinchot.nix;
   "pine" = import ./nix/pine.nix;

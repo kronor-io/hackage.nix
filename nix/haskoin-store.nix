@@ -4175,4 +4175,16 @@
       default = "r0";
     };
   };
+  "2.2.1" = {
+    sha256 = "8f106dd545a3ffba4c971edc5259e826e981b909fdda20e05fd20c967c27f48a";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/haskoin-store-2.2.1-r0-52304068b0690fed1ea6c3497b1e3db9e3465429957cfdb9baceb22d0842f21a.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-11T20:49:45Z";
+        sha256 = "52304068b0690fed1ea6c3497b1e3db9e3465429957cfdb9baceb22d0842f21a";
+      };
+      default = "r0";
+    };
+  };
 }

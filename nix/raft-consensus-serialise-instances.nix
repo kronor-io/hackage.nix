@@ -23,4 +23,16 @@
       default = "r0";
     };
   };
+  "0.3.0.1" = {
+    sha256 = "79ce49842fc9093f48349311517716a58283c2a93313cc3cd98b94d7a958cfb2";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/raft-consensus-serialise-instances-0.3.0.1-r0-0c849ff7b7f2ce08c173bfb73bf146902e16c9e23e70cdb760646e339ee84976.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-11T19:21:11Z";
+        sha256 = "0c849ff7b7f2ce08c173bfb73bf146902e16c9e23e70cdb760646e339ee84976";
+      };
+      default = "r0";
+    };
+  };
 }

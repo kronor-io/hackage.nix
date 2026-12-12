@@ -53,4 +53,16 @@
       default = "r0";
     };
   };
+  "1.2.0.0" = {
+    sha256 = "d2ccf63ae7cabfc9a6b09b8ec157e530fe7b942637b78de77ba12cb64691f1a0";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/dataframe-arrow-bridge-1.2.0.0-r0-40f01a9e73df2b432d637dbbf0ff83350fa7dfd4e4b9ff647bcf2495594c3bd7.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-11T00:35:39Z";
+        sha256 = "40f01a9e73df2b432d637dbbf0ff83350fa7dfd4e4b9ff647bcf2495594c3bd7";
+      };
+      default = "r0";
+    };
+  };
 }
