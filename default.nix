@@ -1618,6 +1618,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "aihc-cpp" = import ./nix/aihc-cpp.nix;
   "aihc-parser" = import ./nix/aihc-parser.nix;
   "aihc-resolve" = import ./nix/aihc-resolve.nix;
+  "aihc-tar" = import ./nix/aihc-tar.nix;
   "aihc-tc" = import ./nix/aihc-tc.nix;
   "aip" = import ./nix/aip.nix;
   "aip-version" = import ./nix/aip-version.nix;
@@ -2730,6 +2731,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "benri-hspec" = import ./nix/benri-hspec.nix;
   "bento" = import ./nix/bento.nix;
   "berkeleydb" = import ./nix/berkeleydb.nix;
+  "bernstein" = import ./nix/bernstein.nix;
   "berp" = import ./nix/berp.nix;
   "bert" = import ./nix/bert.nix;
   "besout" = import ./nix/besout.nix;
@@ -6140,6 +6142,8 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "fieldwise" = import ./nix/fieldwise.nix;
   "fig" = import ./nix/fig.nix;
   "figment" = import ./nix/figment.nix;
+  "figment-dhall" = import ./nix/figment-dhall.nix;
+  "figment-wai" = import ./nix/figment-wai.nix;
   "file-collection" = import ./nix/file-collection.nix;
   "file-command-qq" = import ./nix/file-command-qq.nix;
   "file-embed" = import ./nix/file-embed.nix;
@@ -7917,6 +7921,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "haquery" = import ./nix/haquery.nix;
   "haquil" = import ./nix/haquil.nix;
   "har" = import ./nix/har.nix;
+  "haraglide" = import ./nix/haraglide.nix;
   "harchive" = import ./nix/harchive.nix;
   "hardware-edsl" = import ./nix/hardware-edsl.nix;
   "harfbuzz-pure" = import ./nix/harfbuzz-pure.nix;

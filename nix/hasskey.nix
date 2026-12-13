@@ -11,4 +11,16 @@
       default = "r0";
     };
   };
+  "1.1.0.0" = {
+    sha256 = "581d03de21bda23e717e6ae4eab7bb0e231cec89840b05865d4ce618b7161ec6";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hasskey-1.1.0.0-r0-0cc88c685fd37f20b11c2046762a024172a55bc61972da425713b9ad14727bc6.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-12T13:05:23Z";
+        sha256 = "0cc88c685fd37f20b11c2046762a024172a55bc61972da425713b9ad14727bc6";
+      };
+      default = "r0";
+    };
+  };
 }

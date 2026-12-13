@@ -23,4 +23,16 @@
       default = "r0";
     };
   };
+  "0.3.1.0" = {
+    sha256 = "99297db38de6b04efa4fff257320b3acc19323c459859fb663801bc852de681b";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/figment-0.3.1.0-r0-7ac8f8d6034e5e295689a0563552dae132c256af45307503ab6ee77232f57c6f.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-12T07:11:42Z";
+        sha256 = "7ac8f8d6034e5e295689a0563552dae132c256af45307503ab6ee77232f57c6f";
+      };
+      default = "r0";
+    };
+  };
 }

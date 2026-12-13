@@ -23,4 +23,16 @@
       default = "r0";
     };
   };
+  "0.3.0.1" = {
+    sha256 = "ad3e71fa6f7bdec650055331d925f09e0160b74e3e66673eb55dece40347964a";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/quantex-0.3.0.1-r0-c21ee28612f90a84bc209f37f37a83209aeba21904609468143ab7495bc86daf.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-12T21:02:35Z";
+        sha256 = "c21ee28612f90a84bc209f37f37a83209aeba21904609468143ab7495bc86daf";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -302,7 +302,13 @@
         revTimestamp = "2026-11-24T07:46:03Z";
         sha256 = "ead6de9b2ab045eafd184723ef1d35a3db4bf9070ee45e8f74a4ffdd18122dd0";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/tls-session-manager-0.1.4-r1-1d6eedd1b5169ad9826e870ee0b7b3b84a235fdc7735befe426a4bce6a6feb08.nix;
+        revNum = 1;
+        revTimestamp = "2026-12-12T22:13:32Z";
+        sha256 = "1d6eedd1b5169ad9826e870ee0b7b3b84a235fdc7735befe426a4bce6a6feb08";
+      };
+      default = "r1";
     };
   };
 }

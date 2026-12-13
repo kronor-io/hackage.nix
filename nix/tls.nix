@@ -2888,7 +2888,13 @@
         revTimestamp = "2026-12-02T02:22:41Z";
         sha256 = "d5dd8019548db659c39b4053651d834be05c427e11e202d8a3b364af50b92a3d";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/tls-2.6.5-r1-fd23529a17e6d7daf96c24cacad772b9f9f4d706b206d4968283480150a73b1a.nix;
+        revNum = 1;
+        revTimestamp = "2026-12-12T22:13:31Z";
+        sha256 = "fd23529a17e6d7daf96c24cacad772b9f9f4d706b206d4968283480150a73b1a";
+      };
+      default = "r1";
     };
   };
 }
