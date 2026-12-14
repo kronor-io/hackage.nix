@@ -47,4 +47,16 @@
       default = "r0";
     };
   };
+  "0.2.0.0" = {
+    sha256 = "87ab3ac4f1ba16c6da8566207932d832b91b6ac5575675db9162d2b9800a20dc";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/packstream-bolt-0.2.0.0-r0-6921d2aff2e05afbeacf17f145abec8250bd841bc28c7585b639de09c956b3b1.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-13T16:41:43Z";
+        sha256 = "6921d2aff2e05afbeacf17f145abec8250bd841bc28c7585b639de09c956b3b1";
+      };
+      default = "r0";
+    };
+  };
 }

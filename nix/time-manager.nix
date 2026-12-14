@@ -221,6 +221,18 @@
       default = "r0";
     };
   };
+  "0.4.3" = {
+    sha256 = "350ad03215824cc91d8c41e433e26a8fbb1912a968901201de5501b683f9ded5";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/time-manager-0.4.3-r0-0806cc36ba18eb91d6062c452ee5a8b20ca755ef72649cd34b0e3665e77c78f7.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-13T01:20:53Z";
+        sha256 = "0806cc36ba18eb91d6062c452ee5a8b20ca755ef72649cd34b0e3665e77c78f7";
+      };
+      default = "r0";
+    };
+  };
   "0.5.0" = {
     sha256 = "1a999dcb3b99d5826a4a6a46548bd322658e2a4aa165519ec89d7c148f0b53c2";
     revisions = {

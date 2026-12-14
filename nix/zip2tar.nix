@@ -20,7 +20,13 @@
         revTimestamp = "2026-12-06T09:22:25Z";
         sha256 = "0080301fcdfa72433bb3e237eefa65ed8eeabad1a0fa1e6c2baf124ca884bdfe";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/zip2tar-0.0.0.1-r1-c06961e18347a0b65249af2f14f6501f7ca1f7b8f87ec0cf95df52dd64109143.nix;
+        revNum = 1;
+        revTimestamp = "2026-12-13T09:07:43Z";
+        sha256 = "c06961e18347a0b65249af2f14f6501f7ca1f7b8f87ec0cf95df52dd64109143";
+      };
+      default = "r1";
     };
   };
 }
