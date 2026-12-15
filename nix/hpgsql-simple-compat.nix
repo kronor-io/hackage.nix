@@ -47,4 +47,16 @@
       default = "r0";
     };
   };
+  "0.5.0" = {
+    sha256 = "7b268960992dc8424e3c9019268ba49de4931b9fee67093defe7dfba92903035";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hpgsql-simple-compat-0.5.0-r0-061f1a7fd6a5a0242b06984179a790737a6922e6d65887320a570d4b09648938.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-14T20:45:20Z";
+        sha256 = "061f1a7fd6a5a0242b06984179a790737a6922e6d65887320a570d4b09648938";
+      };
+      default = "r0";
+    };
+  };
 }

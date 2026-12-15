@@ -41,4 +41,16 @@
       default = "r1";
     };
   };
+  "0.3.0.0" = {
+    sha256 = "f8563d542ab0044011713e4ebb4fffaeaed3e771c76fa210410945e0bc1bf03b";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/acme-not-a-joke-0.3.0.0-r0-b3af4163b455da6042bb120867d2b5253c312989e8b42d6ed45b8490cec97ea0.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-14T20:56:55Z";
+        sha256 = "b3af4163b455da6042bb120867d2b5253c312989e8b42d6ed45b8490cec97ea0";
+      };
+      default = "r0";
+    };
+  };
 }

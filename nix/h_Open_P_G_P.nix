@@ -1853,6 +1853,18 @@
       default = "r0";
     };
   };
+  "3.7.10" = {
+    sha256 = "29a89732da1f4ba3423989401804e7008081a3f98dfe8119c776a03840b63604";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hOpenPGP-3.7.10-r0-bd11ebacbec27cbb8534dd60c07907c4196d9157a82bb74e3424f0e0f2f08c36.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-14T13:25:15Z";
+        sha256 = "bd11ebacbec27cbb8534dd60c07907c4196d9157a82bb74e3424f0e0f2f08c36";
+      };
+      default = "r0";
+    };
+  };
   "3.7.2" = {
     sha256 = "3ff6f44d423be63302a52b9ec9a9277e5dde71b03fd746377cfbc0901e018d18";
     revisions = {

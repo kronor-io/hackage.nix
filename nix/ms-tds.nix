@@ -227,4 +227,16 @@
       default = "r1";
     };
   };
+  "0.5.3.0" = {
+    sha256 = "825b77e5f33d09185d7d80522a8afb00c0220cccd3991ade9ce2a931dca359df";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/ms-tds-0.5.3.0-r0-0e7a7ec4e06668ea55cc541db295b80184e168e23932c7a8be0b02adb415f8b7.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-14T23:23:30Z";
+        sha256 = "0e7a7ec4e06668ea55cc541db295b80184e168e23932c7a8be0b02adb415f8b7";
+      };
+      default = "r0";
+    };
+  };
 }

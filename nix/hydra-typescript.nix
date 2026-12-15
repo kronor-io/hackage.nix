@@ -119,4 +119,16 @@
       default = "r0";
     };
   };
+  "0.18.2" = {
+    sha256 = "bf77cb55d734946d87813d3bbd017140f58651e11ce4f77c6137b6cbbcb51934";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hydra-typescript-0.18.2-r0-0cd4a9b30a01ebb3db83cde1e232d3bfdcd132e65df7b2484cd504b0fc7d7e94.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-14T19:59:02Z";
+        sha256 = "0cd4a9b30a01ebb3db83cde1e232d3bfdcd132e65df7b2484cd504b0fc7d7e94";
+      };
+      default = "r0";
+    };
+  };
 }

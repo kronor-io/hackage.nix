@@ -3763,6 +3763,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "clashilator" = import ./nix/clashilator.nix;
   "classify" = import ./nix/classify.nix;
   "classify-frog" = import ./nix/classify-frog.nix;
+  "classy-boolean" = import ./nix/classy-boolean.nix;
   "classy-effects" = import ./nix/classy-effects.nix;
   "classy-effects-base" = import ./nix/classy-effects-base.nix;
   "classy-effects-th" = import ./nix/classy-effects-th.nix;
@@ -6032,6 +6033,9 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "fast-tags" = import ./nix/fast-tags.nix;
   "fast-tagsoup" = import ./nix/fast-tagsoup.nix;
   "fast-tagsoup-utf8-only" = import ./nix/fast-tagsoup-utf8-only.nix;
+  "fast-xml" = import ./nix/fast-xml.nix;
+  "fast-xml-conduit" = import ./nix/fast-xml-conduit.nix;
+  "fast-xml-streamly" = import ./nix/fast-xml-streamly.nix;
   "fasta" = import ./nix/fasta.nix;
   "fastbayes" = import ./nix/fastbayes.nix;
   "fastcdc" = import ./nix/fastcdc.nix;

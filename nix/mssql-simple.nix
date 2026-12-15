@@ -371,4 +371,16 @@
       default = "r1";
     };
   };
+  "0.7.6.1" = {
+    sha256 = "767240c10925b4622f6a1b550b9f1af074c8d37490dbf532b471e6b1b1bb64ec";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/mssql-simple-0.7.6.1-r0-abcf22cc336ac1880d39060f07b6b722f26cd4ed0237bf47333b86efd8ef01ce.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-14T23:37:39Z";
+        sha256 = "abcf22cc336ac1880d39060f07b6b722f26cd4ed0237bf47333b86efd8ef01ce";
+      };
+      default = "r0";
+    };
+  };
 }

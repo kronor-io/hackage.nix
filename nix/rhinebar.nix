@@ -23,4 +23,16 @@
       default = "r0";
     };
   };
+  "0.1.1.1" = {
+    sha256 = "09ed4d8039eeed56fdfc586dc14720a29a09e5f0fbbbcbd921dbb5f2ee040be9";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/rhinebar-0.1.1.1-r0-842db0a76068fb33695a40c7dcbcd3e2d861c1f7ab4f49b9483ebc7e6d55ffff.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-14T15:17:45Z";
+        sha256 = "842db0a76068fb33695a40c7dcbcd3e2d861c1f7ab4f49b9483ebc7e6d55ffff";
+      };
+      default = "r0";
+    };
+  };
 }
