@@ -179,4 +179,16 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "773864a9cd5abc880ffa8ee5123a936b9499d62f7962e4317915d852c9c52d47";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-ecr-2.1-r0-eb53eb72e29ccd1fe91bf2d413c5d6b05e55edac44e0264b14ed424bc8c9bf0d.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-15T07:45:24Z";
+        sha256 = "eb53eb72e29ccd1fe91bf2d413c5d6b05e55edac44e0264b14ed424bc8c9bf0d";
+      };
+      default = "r0";
+    };
+  };
 }

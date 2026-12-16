@@ -71,4 +71,16 @@
       default = "r0";
     };
   };
+  "0.3.0.1" = {
+    sha256 = "e6d2bdfbea81f4e1dc3dfb800b103d35837ac599a3c0cb424f41c23cd1a21a4d";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/sydtest-mutation-runtime-0.3.0.1-r0-909b6ac35e800423dfd02e28355428f529c913d10b1ccd0f732774be05242e90.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-15T16:59:38Z";
+        sha256 = "909b6ac35e800423dfd02e28355428f529c913d10b1ccd0f732774be05242e90";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -20,7 +20,13 @@
         revTimestamp = "2026-12-10T10:17:58Z";
         sha256 = "3a8c664c294b6ffc6a8abcd093258610881591608d129eed36d3d0052709be7f";
       };
-      default = "r2";
+      r3 = {
+        nix = import ../hackage/mssql-simple-entra-0.1.0.0-r3-4a3d07f918bc0e5a783ca394c42307e17f17e32c70e4cb02596d9fe1abf22f88.nix;
+        revNum = 3;
+        revTimestamp = "2026-12-15T06:28:57Z";
+        sha256 = "4a3d07f918bc0e5a783ca394c42307e17f17e32c70e4cb02596d9fe1abf22f88";
+      };
+      default = "r3";
     };
   };
 }

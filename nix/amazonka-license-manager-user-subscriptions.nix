@@ -17,4 +17,16 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "cbacb0d33e1dc6818d190e0b9ea5879591c1bbae0b04f97a65e39b97a93fda3d";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-license-manager-user-subscriptions-2.1-r0-2ff0ef535c44909bfad49e85a8302e59d1a53d9dad0e67360bb8ab455f7d7eb5.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-15T07:52:40Z";
+        sha256 = "2ff0ef535c44909bfad49e85a8302e59d1a53d9dad0e67360bb8ab455f7d7eb5";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -17,4 +17,16 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "e4a719b2acdd6226225adb595a9b296f70227dab005fe42a223366109d72a84c";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-pipes-2.1-r0-35c37529250506b9a0458fcd5db68a171097edad1128f2c8f79bd315ae319d54.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-15T07:53:17Z";
+        sha256 = "35c37529250506b9a0458fcd5db68a171097edad1128f2c8f79bd315ae319d54";
+      };
+      default = "r0";
+    };
+  };
 }

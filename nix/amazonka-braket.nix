@@ -17,4 +17,16 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "5e090858b0543cb4a0244a4c259e56a1294da5ebe4971e6a5f8a591488566bc0";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-braket-2.1-r0-d22dcd04a92323b8291bfa37ec99994356af69f986d41c64a6d52558e100142e.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-15T07:44:15Z";
+        sha256 = "d22dcd04a92323b8291bfa37ec99994356af69f986d41c64a6d52558e100142e";
+      };
+      default = "r0";
+    };
+  };
 }

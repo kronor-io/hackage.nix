@@ -17,4 +17,16 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "5122e5c119835af7684dd56f481d39a77a27b81c204b4228b6566b4e2c3f9c5e";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-oam-2.1-r0-3df970e0ed007523b94341632019d63848966d77fc3793eb5eea4f4ed8680085.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-15T07:53:03Z";
+        sha256 = "3df970e0ed007523b94341632019d63848966d77fc3793eb5eea4f4ed8680085";
+      };
+      default = "r0";
+    };
+  };
 }

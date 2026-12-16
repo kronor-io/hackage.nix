@@ -47,4 +47,16 @@
       default = "r0";
     };
   };
+  "0.2.0.1" = {
+    sha256 = "12885dee733931525ecba4a51779bd451d8be8fe4293868ee500bb5a977cf820";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/fast-xml-0.2.0.1-r0-7edfed769cbe0a7537c6b50d42715c68a5b040b063bfb14a012972427bb0fc64.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-15T12:13:34Z";
+        sha256 = "7edfed769cbe0a7537c6b50d42715c68a5b040b063bfb14a012972427bb0fc64";
+      };
+      default = "r0";
+    };
+  };
 }

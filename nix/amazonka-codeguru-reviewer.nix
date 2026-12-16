@@ -17,4 +17,16 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "56c016ef9122c0c9c424c4a96acf2f6e6a304d16a47c0fc87494d4ab319f52b3";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-codeguru-reviewer-2.1-r0-ebbc0f34728865f2b3956fdcb0d5bff970012e08dbc26ba9dec280053847085b.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-15T07:44:33Z";
+        sha256 = "ebbc0f34728865f2b3956fdcb0d5bff970012e08dbc26ba9dec280053847085b";
+      };
+      default = "r0";
+    };
+  };
 }

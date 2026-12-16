@@ -17,4 +17,16 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "e3125c83b56ba2c495573df7f215450c09982bf6be4713ee6286782e43a3bb7a";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-rolesanywhere-2.1-r0-18dff567241589aaf748a3863706e4731da45f5e0f06af58859cdc8893ecd807.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-15T07:53:30Z";
+        sha256 = "18dff567241589aaf748a3863706e4731da45f5e0f06af58859cdc8893ecd807";
+      };
+      default = "r0";
+    };
+  };
 }

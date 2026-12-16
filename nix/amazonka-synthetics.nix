@@ -17,4 +17,16 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "6da3dd65a47c3db99df14382fcd9b5858be7ff2558733aa53957f0edf235e17f";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-synthetics-2.1-r0-b664c5de1e9ff09a51b17ad92b00a3792cff377bd7adcd1f11038f2fb723d752.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-15T07:54:06Z";
+        sha256 = "b664c5de1e9ff09a51b17ad92b00a3792cff377bd7adcd1f11038f2fb723d752";
+      };
+      default = "r0";
+    };
+  };
 }

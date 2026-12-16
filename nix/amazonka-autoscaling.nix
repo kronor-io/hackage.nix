@@ -905,4 +905,16 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "3ea66bf8ef777c597fcde219103888ecb57925d57ec6b45ee0f1f27ef29c49eb";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-autoscaling-2.1-r0-b7bef1789f98944525dd0d7319665068cf5b610cb2c769bdeb66487923bdc560.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-15T07:44:11Z";
+        sha256 = "b7bef1789f98944525dd0d7319665068cf5b610cb2c769bdeb66487923bdc560";
+      };
+      default = "r0";
+    };
+  };
 }

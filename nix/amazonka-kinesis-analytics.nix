@@ -107,4 +107,16 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "aa318f2df7111bd1b85084671d5337274eccc006669c361302ceb1522231d58d";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-kinesis-analytics-2.1-r0-a5ac574e6d727e42eb267bab7b44abc7691beff96ac5d9d81240a90d51e5d185.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-15T07:52:27Z";
+        sha256 = "a5ac574e6d727e42eb267bab7b44abc7691beff96ac5d9d81240a90d51e5d185";
+      };
+      default = "r0";
+    };
+  };
 }

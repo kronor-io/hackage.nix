@@ -17,4 +17,16 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "470311f84a0d2f0a06eb342aa18c1e16b336284a47b54a42b0fde22e0ab8fba1";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-location-2.1-r0-055f759faeb8e614236087078421a9e7a956ae8baa51e3a056f748325f09f5f0.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-15T07:52:41Z";
+        sha256 = "055f759faeb8e614236087078421a9e7a956ae8baa51e3a056f748325f09f5f0";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -11,4 +11,16 @@
       default = "r0";
     };
   };
+  "0.3.0" = {
+    sha256 = "9179ca83b6d5d850f5ff33134b6f6669b47e4112a2c72218f6dddceeb0118cfd";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/testbed-0.3.0-r0-59c1b8a7736352414bf25c4f94247062344ff4522ba28630634ed1e8f5cacb07.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-15T23:10:33Z";
+        sha256 = "59c1b8a7736352414bf25c4f94247062344ff4522ba28630634ed1e8f5cacb07";
+      };
+      default = "r0";
+    };
+  };
 }

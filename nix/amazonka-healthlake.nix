@@ -17,4 +17,16 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "3bc59e27e89465ceedadfe86752f1be5b326fa21786b37a65d1633d1191a3c9b";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-healthlake-2.1-r0-57e5d33767eb5a58d0fe9cae60980efade93c2b5df411426129a1b7a3659378f.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-15T07:46:32Z";
+        sha256 = "57e5d33767eb5a58d0fe9cae60980efade93c2b5df411426129a1b7a3659378f";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -467,4 +467,16 @@
       default = "r0";
     };
   };
+  "1.1.4" = {
+    sha256 = "ecb72ba76f8435454053e6a4364df3e501ba103558db01509081f3f8b611f99e";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/json-rpc-1.1.4-r0-5ac2b97a335fe17cc24e22fcf6304f37e5e67b2fddcdea5b14141e5b2adbe330.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-15T23:09:36Z";
+        sha256 = "5ac2b97a335fe17cc24e22fcf6304f37e5e67b2fddcdea5b14141e5b2adbe330";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -272,7 +272,13 @@
         revTimestamp = "2026-11-08T16:25:54Z";
         sha256 = "649ea3fe6dd9ca49a96105869282c981120d72ec9a319aa850863bafee79748f";
       };
-      default = "r7";
+      r8 = {
+        nix = import ../hackage/hedgehog-classes-0.2.5.4-r8-ba468daa7730460a810499f6712bd676d2199640bd6271485d55a1c1e1205ce6.nix;
+        revNum = 8;
+        revTimestamp = "2026-12-16T00:05:29Z";
+        sha256 = "ba468daa7730460a810499f6712bd676d2199640bd6271485d55a1c1e1205ce6";
+      };
+      default = "r8";
     };
   };
 }

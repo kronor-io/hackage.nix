@@ -23,4 +23,16 @@
       default = "r0";
     };
   };
+  "0.3.8" = {
+    sha256 = "8a7198a57c9dbc4ec33bfafd6c0aa8526ba27d60ffe2691dccd52d0a7bc457da";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/aihc-resolve-0.3.8-r0-e0654ec4a1cd31604886acbd7a921722919953b11fe228c82ef023b0068155fb.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-15T06:05:15Z";
+        sha256 = "e0654ec4a1cd31604886acbd7a921722919953b11fe228c82ef023b0068155fb";
+      };
+      default = "r0";
+    };
+  };
 }

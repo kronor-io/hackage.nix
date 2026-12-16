@@ -557,4 +557,16 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "23bedbd370255fcbf5d8d037fe203e2ddd8bb97f50715ff49796a1e3ffe9ca4a";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-ssm-2.1-r0-4488b22768cbea281266271b54cd8eaa9689c365d7d8ba86866aa227739ca0a4.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-15T07:53:58Z";
+        sha256 = "4488b22768cbea281266271b54cd8eaa9689c365d7d8ba86866aa227739ca0a4";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -17,4 +17,16 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "3e6847e9b6dd4c64f2b67afd34867dbe085655697472d333f2b1849485c320b8";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-arc-zonal-shift-2.1-r0-612c7f47d178d2b0106f5c74f4fd2b1879cf003413d6cbbbd7ce7829234c639c.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-15T07:44:09Z";
+        sha256 = "612c7f47d178d2b0106f5c74f4fd2b1879cf003413d6cbbbd7ce7829234c639c";
+      };
+      default = "r0";
+    };
+  };
 }

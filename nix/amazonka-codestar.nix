@@ -71,4 +71,16 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "d80ae862cc98fd0171424febaac8d77f62cae52ba0e4e6f4268cda91e8422f11";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-codestar-2.1-r0-e543d0ec268f13749b572ac58691e445f8f1ec081caf5f9d57f901b325483990.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-15T07:44:35Z";
+        sha256 = "e543d0ec268f13749b572ac58691e445f8f1ec081caf5f9d57f901b325483990";
+      };
+      default = "r0";
+    };
+  };
 }

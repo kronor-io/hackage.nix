@@ -17,4 +17,16 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "81c9d9b6f097862be1fae39e6543aa4f6fbf3f58d71961a7920083c3540b2370";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-application-insights-2.1-r0-e99de39608ac669f78e808666aff80bf567ef6487a441a830041d1d90ebd2673.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-15T07:44:04Z";
+        sha256 = "e99de39608ac669f78e808666aff80bf567ef6487a441a830041d1d90ebd2673";
+      };
+      default = "r0";
+    };
+  };
 }

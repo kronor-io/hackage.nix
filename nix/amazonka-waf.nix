@@ -287,4 +287,16 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "2587c4b80bb01f5cdd431728d1711225f51c60a18eb6393d7469bc92d549864c";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-waf-2.1-r0-56b459c4710d53f0f788428f4368b40c238bd70b6332d09ecb29a13390b604a8.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-15T07:54:12Z";
+        sha256 = "56b459c4710d53f0f788428f4368b40c238bd70b6332d09ecb29a13390b604a8";
+      };
+      default = "r0";
+    };
+  };
 }

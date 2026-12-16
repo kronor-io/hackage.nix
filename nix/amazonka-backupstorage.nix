@@ -17,4 +17,16 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "9d15cd3a42f489376f98a9db2d8caaa161eba886fbcf5a523a3916a12cebaa29";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-backupstorage-2.1-r0-8ffa4ede469bf044596d78464b854539c2e593e2a1a2a09ecd0d9e59321dccd2.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-15T07:44:13Z";
+        sha256 = "8ffa4ede469bf044596d78464b854539c2e593e2a1a2a09ecd0d9e59321dccd2";
+      };
+      default = "r0";
+    };
+  };
 }

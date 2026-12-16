@@ -17,4 +17,16 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "cab2e293a45185206f54127cc9ec0a134a746ea9371741104f7e3bd38855c775";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-resiliencehub-2.1-r0-9ad932244bd795afa802df17a0b7c7a8cb6646991687027027702fcd2fe13851.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-15T07:53:27Z";
+        sha256 = "9ad932244bd795afa802df17a0b7c7a8cb6646991687027027702fcd2fe13851";
+      };
+      default = "r0";
+    };
+  };
 }

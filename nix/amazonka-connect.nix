@@ -53,4 +53,16 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "546f4ef4b494c9400441054f447094cfd66f94e9a3084f55fab491b51ab91c53";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-connect-2.1-r0-6786d1e09a1d42dbbf7ac3703a636a567c7bf6fb51a122baa4251ad00e911e53.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-15T07:44:50Z";
+        sha256 = "6786d1e09a1d42dbbf7ac3703a636a567c7bf6fb51a122baa4251ad00e911e53";
+      };
+      default = "r0";
+    };
+  };
 }

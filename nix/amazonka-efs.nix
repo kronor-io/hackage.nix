@@ -449,4 +449,16 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "540125e29cddeeeef1e2ea5496cd573fc642ddcfabeb13a90cf32939dc519bd3";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-efs-2.1-r0-fdf06bccfad4c9088b9b19542e23bd363e5c8af20986b63afc27a06fa598aa2b.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-15T07:45:26Z";
+        sha256 = "fdf06bccfad4c9088b9b19542e23bd363e5c8af20986b63afc27a06fa598aa2b";
+      };
+      default = "r0";
+    };
+  };
 }
