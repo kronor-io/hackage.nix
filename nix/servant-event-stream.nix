@@ -149,4 +149,16 @@
       default = "r0";
     };
   };
+  "0.4.0.3" = {
+    sha256 = "ac23b53c8fd399602f3c4ae4ac7136b421cd3437ff961801625803b32d9cea83";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/servant-event-stream-0.4.0.3-r0-8496c6725e28dfc9d5e22d9bbeedeca3bab36ad4cf043512b89c173005659fc0.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-16T16:26:41Z";
+        sha256 = "8496c6725e28dfc9d5e22d9bbeedeca3bab36ad4cf043512b89c173005659fc0";
+      };
+      default = "r0";
+    };
+  };
 }

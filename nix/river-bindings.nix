@@ -11,4 +11,16 @@
       default = "r0";
     };
   };
+  "0.2.0.0" = {
+    sha256 = "1413ee457fe15fc97996bf7d5e6063f546212b353c7fe266da46b9025fbe34c1";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/river-bindings-0.2.0.0-r0-3a15579dd932367fc3ccf7831e562dc186901ca6b1fb238b17663db5e36e8160.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-16T22:47:08Z";
+        sha256 = "3a15579dd932367fc3ccf7831e562dc186901ca6b1fb238b17663db5e36e8160";
+      };
+      default = "r0";
+    };
+  };
 }

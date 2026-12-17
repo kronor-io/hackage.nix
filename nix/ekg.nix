@@ -512,7 +512,13 @@
         revTimestamp = "2026-04-27T18:50:52Z";
         sha256 = "df9815979134383dd8f33ae976e1270eb3918d11c3fd41c1cbf2b6c1ab41047f";
       };
-      default = "r1";
+      r2 = {
+        nix = import ../hackage/ekg-0.4.1.2-r2-f5a71ed59d5fff63c46b52a54a5745b985f72d3b6aa631d5502ecb2b18236a23.nix;
+        revNum = 2;
+        revTimestamp = "2026-12-16T15:49:34Z";
+        sha256 = "f5a71ed59d5fff63c46b52a54a5745b985f72d3b6aa631d5502ecb2b18236a23";
+      };
+      default = "r2";
     };
   };
 }
