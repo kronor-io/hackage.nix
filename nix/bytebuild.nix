@@ -152,7 +152,13 @@
         revTimestamp = "2025-11-17T15:40:50Z";
         sha256 = "2bc1b266dc472bd7d83c1c2bf56b790970d94a2c5ec3d3d59b39c8e4843e8436";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/bytebuild-0.3.17.0-r1-5ee7e419547a3229c7c244674a5bcb3f69b4ee8f887ccd70f165d322bf4208c6.nix;
+        revNum = 1;
+        revTimestamp = "2026-12-17T16:30:24Z";
+        sha256 = "5ee7e419547a3229c7c244674a5bcb3f69b4ee8f887ccd70f165d322bf4208c6";
+      };
+      default = "r1";
     };
   };
   "0.3.4.0" = {

@@ -122,7 +122,13 @@
         revTimestamp = "2025-05-09T14:23:05Z";
         sha256 = "50ff10b2276e667e6c43104b51263e26ca8b92d5a400fe6ed1688cf036a25bbe";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/haskoin-wallet-0.9.4-r1-44ccfacd92b8e885d3ba78732606550fb1e4b9dec20e9ea89c0415d24c5c47f9.nix;
+        revNum = 1;
+        revTimestamp = "2026-12-17T17:53:07Z";
+        sha256 = "44ccfacd92b8e885d3ba78732606550fb1e4b9dec20e9ea89c0415d24c5c47f9";
+      };
+      default = "r1";
     };
   };
 }

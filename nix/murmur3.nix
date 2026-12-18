@@ -122,7 +122,13 @@
         revTimestamp = "2026-12-15T22:53:19Z";
         sha256 = "5638014591003be76c033df0f3c6ef8abcbafdb10e13d493f4e64ed96ac19d42";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/murmur3-1.0.7-r1-8dc7bbf69f029d5c720add0a7d0386577dd5b742eb9e9d63ea966aa62d8fff36.nix;
+        revNum = 1;
+        revTimestamp = "2026-12-17T17:53:07Z";
+        sha256 = "8dc7bbf69f029d5c720add0a7d0386577dd5b742eb9e9d63ea966aa62d8fff36";
+      };
+      default = "r1";
     };
   };
 }

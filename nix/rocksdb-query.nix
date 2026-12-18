@@ -212,7 +212,13 @@
         revTimestamp = "2026-12-15T23:31:48Z";
         sha256 = "ba2dbc5bbe78c3a792dc5454d52526f650181ed4fe5330189bec81ca0bc8ab67";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/rocksdb-query-0.8.0-r1-3298291dba86beabf47a34b78ac2acbc647ca52c661ef2a099a40cad86e81479.nix;
+        revNum = 1;
+        revTimestamp = "2026-12-17T17:53:09Z";
+        sha256 = "3298291dba86beabf47a34b78ac2acbc647ca52c661ef2a099a40cad86e81479";
+      };
+      default = "r1";
     };
   };
 }

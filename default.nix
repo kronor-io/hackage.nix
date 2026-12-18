@@ -8709,6 +8709,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "hledger-makeitso" = import ./nix/hledger-makeitso.nix;
   "hledger-stockquotes" = import ./nix/hledger-stockquotes.nix;
   "hledger-ui" = import ./nix/hledger-ui.nix;
+  "hledger-ukcgt" = import ./nix/hledger-ukcgt.nix;
   "hledger-vty" = import ./nix/hledger-vty.nix;
   "hledger-web" = import ./nix/hledger-web.nix;
   "hlex" = import ./nix/hlex.nix;
@@ -15513,6 +15514,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "secret-santa" = import ./nix/secret-santa.nix;
   "secret-sharing" = import ./nix/secret-sharing.nix;
   "secretspec" = import ./nix/secretspec.nix;
+  "secretspec-ipc" = import ./nix/secretspec-ipc.nix;
   "secrm" = import ./nix/secrm.nix;
   "sectile" = import ./nix/sectile.nix;
   "secure-memory" = import ./nix/secure-memory.nix;

@@ -224,7 +224,13 @@
         revTimestamp = "2026-12-15T22:58:59Z";
         sha256 = "37fd6d3cdc2df5675f31eef8c9ef95bb8cdc966a942dfc3a5ed286ba42b30d8c";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/nqe-0.7.1-r1-cc24063ec0aa512c2d11a45a93aa8c0e21e2f135f74c1023f62de47d5dc0ef0a.nix;
+        revNum = 1;
+        revTimestamp = "2026-12-17T17:53:07Z";
+        sha256 = "cc24063ec0aa512c2d11a45a93aa8c0e21e2f135f74c1023f62de47d5dc0ef0a";
+      };
+      default = "r1";
     };
   };
 }
