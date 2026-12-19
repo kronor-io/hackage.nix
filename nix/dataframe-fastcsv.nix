@@ -161,4 +161,16 @@
       default = "r0";
     };
   };
+  "1.4.1.6" = {
+    sha256 = "de6010c75a0a8f6399dd09438a2f49a1c92729f372bc3362ea839ef0247586c6";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/dataframe-fastcsv-1.4.1.6-r0-80dc5b9e3a90814684c5d30cc09fd714d5aa7ab1388aa29b887d371f24d0221a.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-18T20:36:18Z";
+        sha256 = "80dc5b9e3a90814684c5d30cc09fd714d5aa7ab1388aa29b887d371f24d0221a";
+      };
+      default = "r0";
+    };
+  };
 }

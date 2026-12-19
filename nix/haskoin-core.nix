@@ -980,7 +980,13 @@
         revTimestamp = "2026-12-17T17:53:06Z";
         sha256 = "98f5bce68993bb3f517d1999150a7be241181acf3f733a6c212e185a7378b261";
       };
-      default = "r1";
+      r2 = {
+        nix = import ../hackage/haskoin-core-4.0.0-r2-75142a498fed06745d9d3a4a9cbf2cebc29b210901795dcf135e02797589ee63.nix;
+        revNum = 2;
+        revTimestamp = "2026-12-18T13:59:36Z";
+        sha256 = "75142a498fed06745d9d3a4a9cbf2cebc29b210901795dcf135e02797589ee63";
+      };
+      default = "r2";
     };
   };
 }

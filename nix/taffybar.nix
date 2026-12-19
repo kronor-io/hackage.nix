@@ -797,4 +797,16 @@
       default = "r0";
     };
   };
+  "7.4.5" = {
+    sha256 = "b1330675c8c9868cd08310d85556e5668a4e0711ca6295ce6c7dc15660c70666";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/taffybar-7.4.5-r0-39283363263782dcb64bb1e9c783c3456d045087e0e54af7e7837c604e273426.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-18T20:25:56Z";
+        sha256 = "39283363263782dcb64bb1e9c783c3456d045087e0e54af7e7837c604e273426";
+      };
+      default = "r0";
+    };
+  };
 }

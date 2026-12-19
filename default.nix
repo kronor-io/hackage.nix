@@ -11516,7 +11516,9 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "mcmc-synthesis" = import ./nix/mcmc-synthesis.nix;
   "mcmc-types" = import ./nix/mcmc-types.nix;
   "mcp" = import ./nix/mcp.nix;
+  "mcp-client" = import ./nix/mcp-client.nix;
   "mcp-hoogle" = import ./nix/mcp-hoogle.nix;
+  "mcp-protocol" = import ./nix/mcp-protocol.nix;
   "mcp-server" = import ./nix/mcp-server.nix;
   "mcp-types" = import ./nix/mcp-types.nix;
   "mcpi" = import ./nix/mcpi.nix;
@@ -12364,6 +12366,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "nemesis" = import ./nix/nemesis.nix;
   "nemesis-titan" = import ./nix/nemesis-titan.nix;
   "neolua" = import ./nix/neolua.nix;
+  "neomusic" = import ./nix/neomusic.nix;
   "neononempty" = import ./nix/neononempty.nix;
   "neptune-backend" = import ./nix/neptune-backend.nix;
   "nerd-font-icons" = import ./nix/nerd-font-icons.nix;
@@ -17433,6 +17436,8 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "tala-syntax" = import ./nix/tala-syntax.nix;
   "tala-tooling" = import ./nix/tala-tooling.nix;
   "talash" = import ./nix/talash.nix;
+  "talos" = import ./nix/talos.nix;
+  "talos-aeson" = import ./nix/talos-aeson.nix;
   "tamarin-prover" = import ./nix/tamarin-prover.nix;
   "tamarin-prover-term" = import ./nix/tamarin-prover-term.nix;
   "tamarin-prover-theory" = import ./nix/tamarin-prover-theory.nix;
@@ -19216,6 +19221,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "weierstrass-functions" = import ./nix/weierstrass-functions.nix;
   "weigh" = import ./nix/weigh.nix;
   "weighted" = import ./nix/weighted.nix;
+  "weighted-lru-cache" = import ./nix/weighted-lru-cache.nix;
   "weighted-regexp" = import ./nix/weighted-regexp.nix;
   "weighted-search" = import ./nix/weighted-search.nix;
   "welford-online-mean-variance" = import ./nix/welford-online-mean-variance.nix;
