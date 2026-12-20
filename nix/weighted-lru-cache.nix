@@ -11,4 +11,28 @@
       default = "r0";
     };
   };
+  "0.1.0.1" = {
+    sha256 = "dba177722f7ee667c91d911aaf18b4c7616709d8c9f28b8b0ccd27f942e7b271";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/weighted-lru-cache-0.1.0.1-r0-2acd9804d113c6add00783920e2490764926894401e25e35f53c739739afed71.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-19T00:53:29Z";
+        sha256 = "2acd9804d113c6add00783920e2490764926894401e25e35f53c739739afed71";
+      };
+      r1 = {
+        nix = import ../hackage/weighted-lru-cache-0.1.0.1-r1-3d67c6752a7d44fb848cb6f1cadeff9d90d203de1b75b5c6cc6da89de28cc235.nix;
+        revNum = 1;
+        revTimestamp = "2026-12-19T03:34:09Z";
+        sha256 = "3d67c6752a7d44fb848cb6f1cadeff9d90d203de1b75b5c6cc6da89de28cc235";
+      };
+      r2 = {
+        nix = import ../hackage/weighted-lru-cache-0.1.0.1-r2-75d9e1bdcfd753986d1a967bede883112056f3031d75f91ce91f0bf96df8b5b7.nix;
+        revNum = 2;
+        revTimestamp = "2026-12-19T03:37:26Z";
+        sha256 = "75d9e1bdcfd753986d1a967bede883112056f3031d75f91ce91f0bf96df8b5b7";
+      };
+      default = "r2";
+    };
+  };
 }

@@ -131,4 +131,16 @@
       default = "r0";
     };
   };
+  "0.2.2.0" = {
+    sha256 = "48e2568aa0bbf75590ca4f7c1643e6e24d86429bc93ea2136bf8dc68fb5bdc76";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/setdown-0.2.2.0-r0-e7e0053decac9933f0a5f5c16b385fae8f92d73cb83fb2725b4f64386b863cdd.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-19T07:07:32Z";
+        sha256 = "e7e0053decac9933f0a5f5c16b385fae8f92d73cb83fb2725b4f64386b863cdd";
+      };
+      default = "r0";
+    };
+  };
 }

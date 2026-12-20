@@ -56,7 +56,13 @@
         revTimestamp = "2026-11-26T01:32:35Z";
         sha256 = "7107e38ef91610629779b9077e22ecb81038285bc0f25f086f9335983f674975";
       };
-      default = "r1";
+      r2 = {
+        nix = import ../hackage/gemini-exports-0.1.0.3-r2-1bb204a875750b8b493a02a18a0e10334530c99d7d162ba57b22100dd160506d.nix;
+        revNum = 2;
+        revTimestamp = "2026-12-19T05:34:01Z";
+        sha256 = "1bb204a875750b8b493a02a18a0e10334530c99d7d162ba57b22100dd160506d";
+      };
+      default = "r2";
     };
   };
 }

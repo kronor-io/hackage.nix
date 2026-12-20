@@ -1380,6 +1380,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "abstract-par-accelerate" = import ./nix/abstract-par-accelerate.nix;
   "abstractly-keyed-implicits" = import ./nix/abstractly-keyed-implicits.nix;
   "abt" = import ./nix/abt.nix;
+  "abuseipdb" = import ./nix/abuseipdb.nix;
   "ac-library-hs" = import ./nix/ac-library-hs.nix;
   "ac-machine" = import ./nix/ac-machine.nix;
   "ac-machine-conduit" = import ./nix/ac-machine-conduit.nix;
@@ -5150,6 +5151,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "digestive-functors-lucid" = import ./nix/digestive-functors-lucid.nix;
   "digestive-functors-scotty" = import ./nix/digestive-functors-scotty.nix;
   "digestive-functors-snap" = import ./nix/digestive-functors-snap.nix;
+  "digiboss" = import ./nix/digiboss.nix;
   "digit" = import ./nix/digit.nix;
   "digitalocean-kzs" = import ./nix/digitalocean-kzs.nix;
   "digits" = import ./nix/digits.nix;

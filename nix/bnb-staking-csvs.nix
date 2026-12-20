@@ -62,7 +62,13 @@
         revTimestamp = "2024-02-04T22:50:14Z";
         sha256 = "21edab16eb78b353aebbe4a1983763bc0ffb825589a4b1a7c891860b23469c90";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/bnb-staking-csvs-0.2.2.0-r1-692e211cdbce4bc0cae1cffb222b0accc166ca3b92f91ec2f1c7138ef023b6d1.nix;
+        revNum = 1;
+        revTimestamp = "2026-12-19T05:27:13Z";
+        sha256 = "692e211cdbce4bc0cae1cffb222b0accc166ca3b92f91ec2f1c7138ef023b6d1";
+      };
+      default = "r1";
     };
   };
 }

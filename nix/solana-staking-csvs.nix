@@ -80,7 +80,13 @@
         revTimestamp = "2025-11-11T07:10:46Z";
         sha256 = "d3e5867314031060a8e2bdf4880f551ce49904497e50f18263e1ad7e171bbf36";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/solana-staking-csvs-0.2.0.0-r1-f3c6f4d8a8eb50d5d9ef96e4a3082b0378f98a2a9c26003d593285bfda33bba9.nix;
+        revNum = 1;
+        revTimestamp = "2026-12-19T05:37:01Z";
+        sha256 = "f3c6f4d8a8eb50d5d9ef96e4a3082b0378f98a2a9c26003d593285bfda33bba9";
+      };
+      default = "r1";
     };
   };
 }
