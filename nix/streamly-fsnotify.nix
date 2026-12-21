@@ -182,7 +182,13 @@
         revTimestamp = "2026-06-08T12:10:31Z";
         sha256 = "4e0d82e1023409766dc3db928102d260ac740ac94bdecbb3d9322ae791bf0d54";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/streamly-fsnotify-2.1.0.3-r1-748cfc766e55466e351245bce33e51e435f39d8926754ffc36fba8d3f83c8bbb.nix;
+        revNum = 1;
+        revTimestamp = "2026-12-20T15:27:10Z";
+        sha256 = "748cfc766e55466e351245bce33e51e435f39d8926754ffc36fba8d3f83c8bbb";
+      };
+      default = "r1";
     };
   };
   "2.1.1" = {
