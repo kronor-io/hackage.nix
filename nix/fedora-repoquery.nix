@@ -227,4 +227,16 @@
       default = "r0";
     };
   };
+  "1.1" = {
+    sha256 = "d959c2f7c303eb861dfb4efa50424ec4aff224b6716eb655b9b2c8d9ed8c5187";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/fedora-repoquery-1.1-r0-20aad7af00e3268cf9afa436f9828161faeb6b140227ba9145c414753b600d9c.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-21T16:41:41Z";
+        sha256 = "20aad7af00e3268cf9afa436f9828161faeb6b140227ba9145c414753b600d9c";
+      };
+      default = "r0";
+    };
+  };
 }

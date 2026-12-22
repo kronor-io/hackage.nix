@@ -11,4 +11,16 @@
       default = "r0";
     };
   };
+  "0.1.1.0" = {
+    sha256 = "d58f4846ee33561fe56d43042feeb4890a3159d98ce5b82a599b358507cee830";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/cronic-0.1.1.0-r0-909388d674e047bd8dc65a01872c028e7060b48eda2ac77d130b8940633ca5b7.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-21T03:18:02Z";
+        sha256 = "909388d674e047bd8dc65a01872c028e7060b48eda2ac77d130b8940633ca5b7";
+      };
+      default = "r0";
+    };
+  };
 }

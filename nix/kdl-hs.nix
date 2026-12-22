@@ -107,4 +107,16 @@
       default = "r0";
     };
   };
+  "1.2.2" = {
+    sha256 = "1c348c0febb55a8fc5364b285a42f2cab422a99c9e932b867a7fdb8056e44e9b";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/kdl-hs-1.2.2-r0-1bd2ab0debba3882852ab5395a024dc8f1f77e2682c5466db1e595aa8795d3db.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-21T03:50:32Z";
+        sha256 = "1bd2ab0debba3882852ab5395a024dc8f1f77e2682c5466db1e595aa8795d3db";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -1007,6 +1007,18 @@
       default = "r0";
     };
   };
+  "2.15.3" = {
+    sha256 = "e759c429b908209facd981231c7f41923a60ff96d32073ca270cb30a1f633b44";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hoauth2-2.15.3-r0-2296a5cbbde5de43b0c483d3cfc5bcdf33d0c5447ba07ff0307a4036f5e91868.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-21T04:39:49Z";
+        sha256 = "2296a5cbbde5de43b0c483d3cfc5bcdf33d0c5447ba07ff0307a4036f5e91868";
+      };
+      default = "r0";
+    };
+  };
   "2.2.0" = {
     sha256 = "f7b570b14db29483776a4d1e7b9b09922b680035c1c42e1d7707b9b587c09dc5";
     revisions = {
