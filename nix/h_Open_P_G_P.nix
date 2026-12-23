@@ -1961,6 +1961,30 @@
       default = "r0";
     };
   };
+  "3.7.18" = {
+    sha256 = "510874ecba28b3b65feb1131d9749c4b0f86737b58deeb8b7a9dad52e36da30b";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hOpenPGP-3.7.18-r0-e28fa9e0aef0acf8439e351df0cb0a79c9c2b218f26ac9a2e31211f7a30ea6a3.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-22T01:51:52Z";
+        sha256 = "e28fa9e0aef0acf8439e351df0cb0a79c9c2b218f26ac9a2e31211f7a30ea6a3";
+      };
+      default = "r0";
+    };
+  };
+  "3.7.19" = {
+    sha256 = "2064ab1c8b8b8b5c264a3e5acce35fd4f33fe19f4f7bca108894d4d5b7334951";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hOpenPGP-3.7.19-r0-6a3f84d7d99dce2745554edfa6140a7514f898e042f71c6461f4d36ae260ede3.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-22T14:25:30Z";
+        sha256 = "6a3f84d7d99dce2745554edfa6140a7514f898e042f71c6461f4d36ae260ede3";
+      };
+      default = "r0";
+    };
+  };
   "3.7.2" = {
     sha256 = "3ff6f44d423be63302a52b9ec9a9277e5dde71b03fd746377cfbc0901e018d18";
     revisions = {

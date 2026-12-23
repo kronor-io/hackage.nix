@@ -11,4 +11,16 @@
       default = "r0";
     };
   };
+  "0.2.0.0" = {
+    sha256 = "596079c66e68206e0fe662b50e8ff0e1b7a1589f834f1147129dd2aea69e839b";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/talos-aeson-0.2.0.0-r0-d17757ad842b70909cbd1a8a63582697e884bb187f4538f695f1911086621ad0.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-22T08:25:58Z";
+        sha256 = "d17757ad842b70909cbd1a8a63582697e884bb187f4538f695f1911086621ad0";
+      };
+      default = "r0";
+    };
+  };
 }

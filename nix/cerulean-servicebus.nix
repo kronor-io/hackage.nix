@@ -23,4 +23,16 @@
       default = "r0";
     };
   };
+  "0.1.2.0" = {
+    sha256 = "12b2cf3f3e4f04c1c98e5c46217961dc76c6b4d53a3e96d48ff26cf0ccb33ac5";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/cerulean-servicebus-0.1.2.0-r0-591b1ff636e3e61a7d1cc024cbd305a17da7741f9cff56a9dbeaf7ac35c5506d.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-22T13:07:16Z";
+        sha256 = "591b1ff636e3e61a7d1cc024cbd305a17da7741f9cff56a9dbeaf7ac35c5506d";
+      };
+      default = "r0";
+    };
+  };
 }
