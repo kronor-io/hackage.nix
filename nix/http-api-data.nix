@@ -566,7 +566,19 @@
         revTimestamp = "2026-03-12T19:32:12Z";
         sha256 = "b8145755fced98db1ac67f4f98c8010cd5f82c121a82b65addea2556b5fbd6d5";
       };
-      default = "r1";
+      r2 = {
+        nix = import ../hackage/http-api-data-0.7-r2-33205ca76ca7e9178968f0a2b265d8d250fc874a1fc8d50dde8c7d2a0f42eae5.nix;
+        revNum = 2;
+        revTimestamp = "2026-12-23T06:24:52Z";
+        sha256 = "33205ca76ca7e9178968f0a2b265d8d250fc874a1fc8d50dde8c7d2a0f42eae5";
+      };
+      r3 = {
+        nix = import ../hackage/http-api-data-0.7-r3-a3a5c1df6199733e7bbdd968281aa315a29225125a829a95d65089bda7b6f892.nix;
+        revNum = 3;
+        revTimestamp = "2026-12-23T06:40:42Z";
+        sha256 = "a3a5c1df6199733e7bbdd968281aa315a29225125a829a95d65089bda7b6f892";
+      };
+      default = "r3";
     };
   };
 }
