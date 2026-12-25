@@ -56,7 +56,13 @@
         revTimestamp = "2026-12-20T14:10:01Z";
         sha256 = "c5f89797e2b6151d67cf8e9db88d4b5bb1473bfeec08a37ea96ea7896534cf4a";
       };
-      default = "r1";
+      r2 = {
+        nix = import ../hackage/ghc-tags-pipes-0.2.0.1-r2-062da70967327b586146cc040f8df4f6674f5270fc28ca8abc0bfd53b0d80854.nix;
+        revNum = 2;
+        revTimestamp = "2026-12-24T11:23:08Z";
+        sha256 = "062da70967327b586146cc040f8df4f6674f5270fc28ca8abc0bfd53b0d80854";
+      };
+      default = "r2";
     };
   };
 }

@@ -299,4 +299,22 @@
       default = "r0";
     };
   };
+  "1.1.0" = {
+    sha256 = "13b168c12e6337125ffe08dfdc0197932c96b7a0d1ea0a054829a164a6887397";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/inline-r-1.1.0-r0-9c625103c946f341fcc490cd6b7b3ae04aa910820bea1040f40a57d08a4f3e85.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-24T00:29:32Z";
+        sha256 = "9c625103c946f341fcc490cd6b7b3ae04aa910820bea1040f40a57d08a4f3e85";
+      };
+      r1 = {
+        nix = import ../hackage/inline-r-1.1.0-r1-95bbafc45c93e3f808d5d06c1967c7c011237bd2ba29c9b0882b0b0dd29a3e25.nix;
+        revNum = 1;
+        revTimestamp = "2026-12-24T18:43:50Z";
+        sha256 = "95bbafc45c93e3f808d5d06c1967c7c011237bd2ba29c9b0882b0b0dd29a3e25";
+      };
+      default = "r1";
+    };
+  };
 }

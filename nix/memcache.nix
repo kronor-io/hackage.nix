@@ -191,4 +191,16 @@
       default = "r0";
     };
   };
+  "0.6.1.0" = {
+    sha256 = "2d3b829fbc3952086c9909a1d72e7143be87302c5333387a54b396b357cffa03";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/memcache-0.6.1.0-r0-0249e2334315caf7cfba5fadb77a26c111c14f3f8587dfdd41cb84c08d769f61.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-24T05:04:38Z";
+        sha256 = "0249e2334315caf7cfba5fadb77a26c111c14f3f8587dfdd41cb84c08d769f61";
+      };
+      default = "r0";
+    };
+  };
 }
