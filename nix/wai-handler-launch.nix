@@ -440,7 +440,13 @@
         revTimestamp = "2024-05-22T15:28:15Z";
         sha256 = "46af1891467def182be8e4be3566d36a8e04cf2bcc608209dae4659f9fa5e1ca";
       };
-      default = "r1";
+      r2 = {
+        nix = import ../hackage/wai-handler-launch-3.0.3.1-r2-cc34e1d9283089156dd53beb51025dbe5dca757e52508d566dbf5c1a73b9d414.nix;
+        revNum = 2;
+        revTimestamp = "2026-12-25T21:36:29Z";
+        sha256 = "cc34e1d9283089156dd53beb51025dbe5dca757e52508d566dbf5c1a73b9d414";
+      };
+      default = "r2";
     };
   };
 }

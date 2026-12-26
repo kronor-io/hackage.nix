@@ -10386,6 +10386,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "katip-wai" = import ./nix/katip-wai.nix;
   "katt" = import ./nix/katt.nix;
   "katydid" = import ./nix/katydid.nix;
+  "kavel-mcp" = import ./nix/kavel-mcp.nix;
   "kawa" = import ./nix/kawa.nix;
   "kawaii" = import ./nix/kawaii.nix;
   "kawhi" = import ./nix/kawhi.nix;
@@ -19892,6 +19893,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "zip-cmd" = import ./nix/zip-cmd.nix;
   "zip-conduit" = import ./nix/zip-conduit.nix;
   "zip-stream" = import ./nix/zip-stream.nix;
+  "zip-writer" = import ./nix/zip-writer.nix;
   "zip2tar" = import ./nix/zip2tar.nix;
   "zipedit" = import ./nix/zipedit.nix;
   "zipkin" = import ./nix/zipkin.nix;

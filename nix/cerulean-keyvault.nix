@@ -11,4 +11,16 @@
       default = "r0";
     };
   };
+  "0.1.2.2" = {
+    sha256 = "63aede0876ccc3532f93d713587d143bada839956308cd07e6fba61949d63deb";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/cerulean-keyvault-0.1.2.2-r0-22904d07fa3e3750557b1a3b16cc8f61f926d091c15e1591167459767fe9f87f.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-25T23:32:11Z";
+        sha256 = "22904d07fa3e3750557b1a3b16cc8f61f926d091c15e1591167459767fe9f87f";
+      };
+      default = "r0";
+    };
+  };
 }

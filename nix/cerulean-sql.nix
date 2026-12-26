@@ -47,4 +47,16 @@
       default = "r0";
     };
   };
+  "0.1.2.2" = {
+    sha256 = "9befd438d984d801ba9fbe05a810a29f940d4fc10c780f64efddfff766216f3f";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/cerulean-sql-0.1.2.2-r0-72ec18a20e916dc7ee0ae475f2b565d5202b81c19ec5eded7c5b8b88948e3361.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-25T23:36:23Z";
+        sha256 = "72ec18a20e916dc7ee0ae475f2b565d5202b81c19ec5eded7c5b8b88948e3361";
+      };
+      default = "r0";
+    };
+  };
 }
