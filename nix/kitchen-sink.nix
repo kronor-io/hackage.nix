@@ -47,4 +47,16 @@
       default = "r1";
     };
   };
+  "0.4.0.0" = {
+    sha256 = "d04a5e477daa78748d9c208c18be42a671e05a5001d716b15c1335ecf2b773c2";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/kitchen-sink-0.4.0.0-r0-bc800361e8295259dcb3d4039e78bb7f889480ea7926b3489737affd461024c8.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-26T17:50:25Z";
+        sha256 = "bc800361e8295259dcb3d4039e78bb7f889480ea7926b3489737affd461024c8";
+      };
+      default = "r0";
+    };
+  };
 }

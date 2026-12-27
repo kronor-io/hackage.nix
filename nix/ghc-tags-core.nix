@@ -281,4 +281,16 @@
       default = "r0";
     };
   };
+  "1.3.0.0" = {
+    sha256 = "f17a070f823ff11a92d2db244348987cc847bbf4ccfc38c4836eea02e08cdf39";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/ghc-tags-core-1.3.0.0-r0-bd3b5eaef30551b435089a7c0dd160c06536cecfd546916e35d6fa008dc58411.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-26T11:48:03Z";
+        sha256 = "bd3b5eaef30551b435089a7c0dd160c06536cecfd546916e35d6fa008dc58411";
+      };
+      default = "r0";
+    };
+  };
 }
