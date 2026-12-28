@@ -191,4 +191,16 @@
       default = "r0";
     };
   };
+  "0.8.0.0" = {
+    sha256 = "f4b23ed1a04f59fbd64144dc10901ca256bb90babb0285cea7f606420cebdbc3";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/baikai-claude-0.8.0.0-r0-24f9d131c8e34ca4fccba3f20ab5a50956763dce2f42856a40b8a735ece06d42.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-27T06:30:30Z";
+        sha256 = "24f9d131c8e34ca4fccba3f20ab5a50956763dce2f42856a40b8a735ece06d42";
+      };
+      default = "r0";
+    };
+  };
 }

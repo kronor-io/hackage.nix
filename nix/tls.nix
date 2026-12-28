@@ -2933,4 +2933,16 @@
       default = "r0";
     };
   };
+  "2.7.3" = {
+    sha256 = "4de9ab4cd7e37b87c6f395205b2dd5d89a037cb47d641bb943e7a0cd26e8d8b1";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/tls-2.7.3-r0-90cd002a2d1fb694197b041078e041c0d60a29d3ec3f43c5495637ffe80f9fd3.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-27T06:47:53Z";
+        sha256 = "90cd002a2d1fb694197b041078e041c0d60a29d3ec3f43c5495637ffe80f9fd3";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -14,7 +14,25 @@
         revTimestamp = "2025-02-11T17:43:48Z";
         sha256 = "ac1a36fb217f3c6ed3ea9cd75f001f0ae799d587b7dcf047ed243724c6b7e759";
       };
-      default = "r1";
+      r2 = {
+        nix = import ../hackage/portage-hs-0.1.0.0-r2-e514534d347e47af7fa1969f6a12a65076a1876fa9279daac6e0eb2833477881.nix;
+        revNum = 2;
+        revTimestamp = "2026-12-27T10:44:15Z";
+        sha256 = "e514534d347e47af7fa1969f6a12a65076a1876fa9279daac6e0eb2833477881";
+      };
+      r3 = {
+        nix = import ../hackage/portage-hs-0.1.0.0-r3-e5da699826d44bdf290cd0c8dacf4c1915f6d65e420913a2d87c817b471c6229.nix;
+        revNum = 3;
+        revTimestamp = "2026-12-27T11:14:10Z";
+        sha256 = "e5da699826d44bdf290cd0c8dacf4c1915f6d65e420913a2d87c817b471c6229";
+      };
+      r4 = {
+        nix = import ../hackage/portage-hs-0.1.0.0-r4-bfafc4babdd3f43bcaafbada990e445f5e7d4df800ea4963b66e31c7274881ef.nix;
+        revNum = 4;
+        revTimestamp = "2026-12-27T11:14:43Z";
+        sha256 = "bfafc4babdd3f43bcaafbada990e445f5e7d4df800ea4963b66e31c7274881ef";
+      };
+      default = "r4";
     };
   };
 }

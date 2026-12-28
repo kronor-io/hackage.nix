@@ -995,4 +995,16 @@
       default = "r0";
     };
   };
+  "1.4.4" = {
+    sha256 = "057d5cc918a24ec8fdd6e67f00b3c2773d21ad40c54f87c0e7513e35372b364b";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/dbus-1.4.4-r0-4ee534bf9fc5d070d3b96ba118ac133ef46d1928fd471530afddf2478fe59f42.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-27T02:25:00Z";
+        sha256 = "4ee534bf9fc5d070d3b96ba118ac133ef46d1928fd471530afddf2478fe59f42";
+      };
+      default = "r0";
+    };
+  };
 }

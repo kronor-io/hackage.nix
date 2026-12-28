@@ -2009,4 +2009,16 @@
       default = "r0";
     };
   };
+  "2.0.3" = {
+    sha256 = "822e0fd77186a72e0c4c41a2626d8c97ff27ee3875369b4d357d176dce4bea9a";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hledger-2.0.3-r0-689a2648d9e75978740352ffb11ad7dd1beea38879bad9500f8a3f6933a6aaee.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-27T23:32:37Z";
+        sha256 = "689a2648d9e75978740352ffb11ad7dd1beea38879bad9500f8a3f6933a6aaee";
+      };
+      default = "r0";
+    };
+  };
 }

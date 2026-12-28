@@ -59,4 +59,28 @@
       default = "r0";
     };
   };
+  "0.4.0.0" = {
+    sha256 = "365e5293efe2aace57c15d9990703ff04be7f45c6158dc1750daff67c150c372";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/river-rhine-0.4.0.0-r0-e9f8b5fe4e021ea238d9edcb0a6e7adcc3bcb17795fe67aa076f7d6362dac7a4.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-27T12:52:10Z";
+        sha256 = "e9f8b5fe4e021ea238d9edcb0a6e7adcc3bcb17795fe67aa076f7d6362dac7a4";
+      };
+      default = "r0";
+    };
+  };
+  "0.5.0.0" = {
+    sha256 = "1bbac4022b97fe08ee892f4f515d5aaa29ef7ab8e30b0298da4be366c27c0f78";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/river-rhine-0.5.0.0-r0-93da55908502ea65665f89e94537b421e63ac9773bf6a43055ecd9854840bc8d.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-27T18:07:49Z";
+        sha256 = "93da55908502ea65665f89e94537b421e63ac9773bf6a43055ecd9854840bc8d";
+      };
+      default = "r0";
+    };
+  };
 }

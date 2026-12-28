@@ -161,4 +161,16 @@
       default = "r1";
     };
   };
+  "0.4.2.2" = {
+    sha256 = "0fd712605b2a759cb433fa52afd0aa70f71ca757cd31983fa31e322db16a8937";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/higgledy-0.4.2.2-r0-ddfe79b60716b9967e99ee7f037b890ab4c817e995b4379505617b960eab2588.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-27T18:29:34Z";
+        sha256 = "ddfe79b60716b9967e99ee7f037b890ab4c817e995b4379505617b960eab2588";
+      };
+      default = "r0";
+    };
+  };
 }

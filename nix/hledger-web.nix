@@ -1811,4 +1811,16 @@
       default = "r0";
     };
   };
+  "2.0.3" = {
+    sha256 = "9d7a8532bc3feacd454899f81a364cddf2f09fa898711a7f42166e0916d2e188";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hledger-web-2.0.3-r0-5396800c3622bb11131ae309db35b3f3afdcb15fd68313a9a0ddad56105a967a.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-27T23:32:40Z";
+        sha256 = "5396800c3622bb11131ae309db35b3f3afdcb15fd68313a9a0ddad56105a967a";
+      };
+      default = "r0";
+    };
+  };
 }

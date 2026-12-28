@@ -35,4 +35,16 @@
       default = "r0";
     };
   };
+  "0.3.0.0" = {
+    sha256 = "be232a9ec73a51f37d5a7136d398f48c7dc9d597336cce2671ca123e43d180ab";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/effectful-wayland-0.3.0.0-r0-8a5b692aeb376f7f751d66084160b85b546ef7711d85c1a1694888fbb9746a33.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-27T12:51:01Z";
+        sha256 = "8a5b692aeb376f7f751d66084160b85b546ef7711d85c1a1694888fbb9746a33";
+      };
+      default = "r0";
+    };
+  };
 }
