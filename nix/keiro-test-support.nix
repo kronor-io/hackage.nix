@@ -203,4 +203,16 @@
       default = "r0";
     };
   };
+  "0.29.0.0" = {
+    sha256 = "db8e6197f856e1ba5667c147ecabbd968fa85918f00fc87fd7cd901525463a6e";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/keiro-test-support-0.29.0.0-r0-4760254cc05655560cfddb5a6308bce3db683e2759823f8a4b8ca19993336843.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-28T08:36:21Z";
+        sha256 = "4760254cc05655560cfddb5a6308bce3db683e2759823f8a4b8ca19993336843";
+      };
+      default = "r0";
+    };
+  };
 }

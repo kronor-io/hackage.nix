@@ -23,4 +23,16 @@
       default = "r0";
     };
   };
+  "0.4.0.0" = {
+    sha256 = "c9d10d2adf019b17565dfe48c5bd98c25ccb5b063425a5e7926ca53eae767930";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/kansoku-api-0.4.0.0-r0-554a681195a2823ce137d3dab7450a1b02f0eb28c290cdf92eec629368db42ab.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-28T15:31:23Z";
+        sha256 = "554a681195a2823ce137d3dab7450a1b02f0eb28c290cdf92eec629368db42ab";
+      };
+      default = "r0";
+    };
+  };
 }

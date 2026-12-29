@@ -1931,6 +1931,18 @@
       default = "r0";
     };
   };
+  "1.52.5" = {
+    sha256 = "c7d3cff99f1c08c909f16418d78384de6c97baecac243b21e5fe17a77034142f";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hledger-1.52.5-r0-ef6c5a5cd6fe811e1945080b4bba80a88b2087a496a0a0dc50473d9bc0f0f1be.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-28T00:19:54Z";
+        sha256 = "ef6c5a5cd6fe811e1945080b4bba80a88b2087a496a0a0dc50473d9bc0f0f1be";
+      };
+      default = "r0";
+    };
+  };
   "1.9" = {
     sha256 = "b5fa4c5cce79210342524503fe5b512f7ec96c00b68a65627ee77daf72809a82";
     revisions = {
