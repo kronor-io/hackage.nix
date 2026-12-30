@@ -83,4 +83,16 @@
       default = "r0";
     };
   };
+  "0.2.0.1" = {
+    sha256 = "bf16769c818fa158ada7b613380b826d778df3b6d6f4da19fb0780b02d59680b";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/aws-eventbridge-cron-0.2.0.1-r0-e7842a880eff6893d575bd7172e136220ada836259a64165a78fd698bb1a7a6c.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-29T06:02:38Z";
+        sha256 = "e7842a880eff6893d575bd7172e136220ada836259a64165a78fd698bb1a7a6c";
+      };
+      default = "r0";
+    };
+  };
 }

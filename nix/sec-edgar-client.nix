@@ -11,4 +11,16 @@
       default = "r0";
     };
   };
+  "0.1.1.0" = {
+    sha256 = "dce89d44bb17d4bd31f5f363b5f3eff046761d6b36336fe773fe965abc1fc58c";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/sec-edgar-client-0.1.1.0-r0-026fd54b9e1f075c79343505180c45ddbf5f06206867617529f8973cc193af4f.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-29T18:50:17Z";
+        sha256 = "026fd54b9e1f075c79343505180c45ddbf5f06206867617529f8973cc193af4f";
+      };
+      default = "r0";
+    };
+  };
 }

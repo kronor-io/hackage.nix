@@ -1316,7 +1316,13 @@
         revTimestamp = "2026-10-08T02:30:50Z";
         sha256 = "d13df58f2cb38fdcaa988b2af62c0c12e8ca4232da39b2c1f5bc0f5af0941665";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/fast-logger-3.2.8-r1-b88b21a82fad8744bb0729be29f6aed8c48b2cf0a89797c683ce44253deedc64.nix;
+        revNum = 1;
+        revTimestamp = "2026-12-29T05:59:42Z";
+        sha256 = "b88b21a82fad8744bb0729be29f6aed8c48b2cf0a89797c683ce44253deedc64";
+      };
+      default = "r1";
     };
   };
   "3.2.9" = {
@@ -1328,7 +1334,13 @@
         revTimestamp = "2026-10-27T10:51:32Z";
         sha256 = "a35d96830af15cde53125dbb02799fe53e60c3312536c2b1fe2d1c3e2a53f2bb";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/fast-logger-3.2.9-r1-a09303b31a1314d3043b8aff7493dc267cf08a3ca413569425a9115bcab7962e.nix;
+        revNum = 1;
+        revTimestamp = "2026-12-29T05:59:42Z";
+        sha256 = "a09303b31a1314d3043b8aff7493dc267cf08a3ca413569425a9115bcab7962e";
+      };
+      default = "r1";
     };
   };
   "3.3.0" = {
@@ -1339,6 +1351,24 @@
         revNum = 0;
         revTimestamp = "2026-11-24T06:57:21Z";
         sha256 = "89a4ed78945ca2ff837cf2d656ba59dc81160acfb888596353705e52d0419140";
+      };
+      r1 = {
+        nix = import ../hackage/fast-logger-3.3.0-r1-6d1af08a54ae74b98e3b7cdd040cffb4b67dccce02e12ab824b258358eb1ab13.nix;
+        revNum = 1;
+        revTimestamp = "2026-12-29T05:59:42Z";
+        sha256 = "6d1af08a54ae74b98e3b7cdd040cffb4b67dccce02e12ab824b258358eb1ab13";
+      };
+      default = "r1";
+    };
+  };
+  "3.3.1" = {
+    sha256 = "cedbe09f61a55d6ee03fd7f3b6f11d80dc359f9c68cdf9617ae4b6eed0316225";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/fast-logger-3.3.1-r0-cce62d5dd912665f8c56f79173b7dfb91b72b1ce61062b275c05a179fc17accd.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-29T06:52:10Z";
+        sha256 = "cce62d5dd912665f8c56f79173b7dfb91b72b1ce61062b275c05a179fc17accd";
       };
       default = "r0";
     };

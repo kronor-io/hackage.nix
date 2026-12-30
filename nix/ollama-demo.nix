@@ -11,4 +11,16 @@
       default = "r0";
     };
   };
+  "0.1.1.0" = {
+    sha256 = "95f7ed5d3f133ecf95f36db6f0550aae8789956ce254bf3dcaf3f28925545b03";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/ollama-demo-0.1.1.0-r0-21dddfcebed4101d34feb490de7e9dceccb09908fcd18800a9a424b2fbad71a1.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-29T19:29:09Z";
+        sha256 = "21dddfcebed4101d34feb490de7e9dceccb09908fcd18800a9a424b2fbad71a1";
+      };
+      default = "r0";
+    };
+  };
 }
