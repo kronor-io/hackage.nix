@@ -188,7 +188,13 @@
         revTimestamp = "2025-12-15T09:52:38Z";
         sha256 = "fcb12227e9e3644da9149fa8f5feda7286a4da9897aef605375f60183f591063";
       };
-      default = "r1";
+      r2 = {
+        nix = import ../hackage/hackage-repo-tool-0.1.1.5-r2-21995a19ab5ee8d8dbf2b35a4bcbf2ffe17de9ec6358e53bf49cb1957ecccf40.nix;
+        revNum = 2;
+        revTimestamp = "2026-12-30T15:38:01Z";
+        sha256 = "21995a19ab5ee8d8dbf2b35a4bcbf2ffe17de9ec6358e53bf49cb1957ecccf40";
+      };
+      default = "r2";
     };
   };
 }

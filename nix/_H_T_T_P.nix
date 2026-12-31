@@ -1094,7 +1094,13 @@
         revTimestamp = "2026-01-15T15:15:48Z";
         sha256 = "4cf03628597ffc2f3760e3da25dee116a64cfea26013d75dc386c98aecea5f6e";
       };
-      default = "r1";
+      r2 = {
+        nix = import ../hackage/HTTP-4000.5.0-r2-99bb07be67d18f989af4c669d0060ed1344d225cfdbf79d54a8ac8651e4d18cc.nix;
+        revNum = 2;
+        revTimestamp = "2026-12-30T09:22:50Z";
+        sha256 = "99bb07be67d18f989af4c669d0060ed1344d225cfdbf79d54a8ac8651e4d18cc";
+      };
+      default = "r2";
     };
   };
 }

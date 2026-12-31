@@ -23,4 +23,22 @@
       default = "r0";
     };
   };
+  "0.1.1.1" = {
+    sha256 = "89287b7f3e6af76106584b055a47313f3cdae80373f9402ee80b08b2d8d5d5a6";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/ollama-demo-0.1.1.1-r0-b9d63add2d4351d56a67873752770157b747a6ff471bf64bc8ce0ac94fe1a86e.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-30T00:38:31Z";
+        sha256 = "b9d63add2d4351d56a67873752770157b747a6ff471bf64bc8ce0ac94fe1a86e";
+      };
+      r1 = {
+        nix = import ../hackage/ollama-demo-0.1.1.1-r1-cac4d1e148956decbe8fc214e2db7437e32243422839cea2309cb32baf931e88.nix;
+        revNum = 1;
+        revTimestamp = "2026-12-30T21:56:13Z";
+        sha256 = "cac4d1e148956decbe8fc214e2db7437e32243422839cea2309cb32baf931e88";
+      };
+      default = "r1";
+    };
+  };
 }

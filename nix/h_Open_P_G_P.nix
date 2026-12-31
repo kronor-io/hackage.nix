@@ -2117,6 +2117,18 @@
       default = "r0";
     };
   };
+  "3.7.29" = {
+    sha256 = "c82245c5a596383e6438b0eff3b794903c4feac7d6ae4bd2a0158bc48a623a29";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hOpenPGP-3.7.29-r0-f934c0c0ff99ac48783a1c5cc8ee594314c5ce16e63c0974e3db27417ba22933.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-30T03:29:10Z";
+        sha256 = "f934c0c0ff99ac48783a1c5cc8ee594314c5ce16e63c0974e3db27417ba22933";
+      };
+      default = "r0";
+    };
+  };
   "3.7.3" = {
     sha256 = "e280cb791de894b73d5eecb18ec8163ff463b788ec6818028f9a92554bcf885d";
     revisions = {
@@ -2125,6 +2137,42 @@
         revNum = 0;
         revTimestamp = "2026-09-19T21:37:43Z";
         sha256 = "391a3c43c1560ebfd09940e997a18d6216f85e2d72dbd14d8d2a400ce53a0ef5";
+      };
+      default = "r0";
+    };
+  };
+  "3.7.30" = {
+    sha256 = "6e07e0df65271383a62f13a418ab56fd84b2ece26b7867359f4afa10f6bef5cc";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hOpenPGP-3.7.30-r0-7e99b16bba0500b472e1ce5766e8b70b72d603601b159e645b7aca50b49aa681.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-30T15:07:49Z";
+        sha256 = "7e99b16bba0500b472e1ce5766e8b70b72d603601b159e645b7aca50b49aa681";
+      };
+      default = "r0";
+    };
+  };
+  "3.7.31" = {
+    sha256 = "0b64a07c4a00b48abe7606f3c4479dfa12334b4263a0a51aef98f6ab009eecb5";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hOpenPGP-3.7.31-r0-b163e2a1e9afb4da9dda9f47a630d2967eae4c6c744bdc82bbbead8cf5eb269b.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-30T18:43:25Z";
+        sha256 = "b163e2a1e9afb4da9dda9f47a630d2967eae4c6c744bdc82bbbead8cf5eb269b";
+      };
+      default = "r0";
+    };
+  };
+  "3.7.32" = {
+    sha256 = "f25457d757c8f8c7dd1f0042b5069b77ef2e465875dc968a11e0f6e743bd9ff8";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hOpenPGP-3.7.32-r0-cee8b17a8e0a5e06e5230660b56d505b755262496559620cd4fc622ee32bcbdc.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-30T19:39:20Z";
+        sha256 = "cee8b17a8e0a5e06e5230660b56d505b755262496559620cd4fc622ee32bcbdc";
       };
       default = "r0";
     };

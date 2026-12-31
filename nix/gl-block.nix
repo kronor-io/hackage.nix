@@ -23,4 +23,16 @@
       default = "r0";
     };
   };
+  "1.2" = {
+    sha256 = "f6d2df803267df0d3f3a2fe4911f9702911449d43c2bfc08413d7c3769406735";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/gl-block-1.2-r0-39063a04417c13ed64a35ba3e1cedf2cef87121892e6075e0ee85c1851c5152c.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-30T18:40:06Z";
+        sha256 = "39063a04417c13ed64a35ba3e1cedf2cef87121892e6075e0ee85c1851c5152c";
+      };
+      default = "r0";
+    };
+  };
 }

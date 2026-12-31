@@ -23,4 +23,40 @@
       default = "r0";
     };
   };
+  "0.1.4.0" = {
+    sha256 = "dd9a9cafdca8b08b2805b7fd7e218c8b2d84891ea197d1c0f3e97a9700967955";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/powerdeck-0.1.4.0-r0-e71d453f70293228dade0c85685bcd858607aaf132de783d9a01ae16c7b9decf.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-30T01:11:47Z";
+        sha256 = "e71d453f70293228dade0c85685bcd858607aaf132de783d9a01ae16c7b9decf";
+      };
+      default = "r0";
+    };
+  };
+  "0.1.5.0" = {
+    sha256 = "d7566922d77b6f39d68d75d0ceb6c4d5604d017690f4e247e9bfaad91db91362";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/powerdeck-0.1.5.0-r0-ba193c2883654b4bbe1e3e148c83780c3b22fc7a586b5a68d7b15a6b7630c5e5.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-30T04:49:15Z";
+        sha256 = "ba193c2883654b4bbe1e3e148c83780c3b22fc7a586b5a68d7b15a6b7630c5e5";
+      };
+      default = "r0";
+    };
+  };
+  "0.1.6.0" = {
+    sha256 = "b208d0afdd8eaa1768b43e20ed960bf3f61c26bd1dcffba8afefda47ef2ca538";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/powerdeck-0.1.6.0-r0-f865fa943b61b03982119e9dc793f38224e21cf38f36ccb3e0437232d13dbba6.nix;
+        revNum = 0;
+        revTimestamp = "2026-12-30T14:49:50Z";
+        sha256 = "f865fa943b61b03982119e9dc793f38224e21cf38f36ccb3e0437232d13dbba6";
+      };
+      default = "r0";
+    };
+  };
 }

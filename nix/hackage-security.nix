@@ -602,7 +602,13 @@
         revTimestamp = "2026-08-03T21:28:45Z";
         sha256 = "3e65c97a175b8bf004213d9c098039752c46cc616ed7ee49c987ad011ab01042";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/hackage-security-0.6.4.0-r1-a00e4c43d358b888b036d50c41ee368e8e8b0ca70080dd1b4f1675b41f7a353c.nix;
+        revNum = 1;
+        revTimestamp = "2026-12-30T15:38:01Z";
+        sha256 = "a00e4c43d358b888b036d50c41ee368e8e8b0ca70080dd1b4f1675b41f7a353c";
+      };
+      default = "r1";
     };
   };
 }

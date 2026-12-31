@@ -146,7 +146,13 @@
         revTimestamp = "2024-08-09T11:34:50Z";
         sha256 = "ab0fbd57acd32e0d5a5f7402dcc23192a1ffa142d86eeed051f59cf54a74ce38";
       };
-      default = "r1";
+      r2 = {
+        nix = import ../hackage/httpd-shed-0.4.1.2-r2-2ed2b0d93a56d6e37fbd952b5f36685bc5e76e54029a8beacd7550d5f217caf0.nix;
+        revNum = 2;
+        revTimestamp = "2026-12-30T09:05:33Z";
+        sha256 = "2ed2b0d93a56d6e37fbd952b5f36685bc5e76e54029a8beacd7550d5f217caf0";
+      };
+      default = "r2";
     };
   };
 }
