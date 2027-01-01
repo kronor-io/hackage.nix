@@ -860,7 +860,13 @@
         revTimestamp = "2026-10-29T19:03:01Z";
         sha256 = "51db4603c240906f13b29be3c02e289ac6d90bae427d487e8404a106ba05f0ac";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/acid-state-0.17.0-r1-5da0953ce5c60d39bc7e9977513cc6f8b5542cd1e427338bd4bd92e84066a6e1.nix;
+        revNum = 1;
+        revTimestamp = "2026-12-31T06:06:26Z";
+        sha256 = "5da0953ce5c60d39bc7e9977513cc6f8b5542cd1e427338bd4bd92e84066a6e1";
+      };
+      default = "r1";
     };
   };
   "0.2" = {

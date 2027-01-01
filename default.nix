@@ -10536,6 +10536,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "kiroku-store-migrations" = import ./nix/kiroku-store-migrations.nix;
   "kit" = import ./nix/kit.nix;
   "kitchen-sink" = import ./nix/kitchen-sink.nix;
+  "kitty-graphics" = import ./nix/kitty-graphics.nix;
   "kleene" = import ./nix/kleene.nix;
   "kleene-list" = import ./nix/kleene-list.nix;
   "kleisli" = import ./nix/kleisli.nix;

@@ -206,7 +206,13 @@
         revTimestamp = "2026-08-22T18:47:23Z";
         sha256 = "87d889590063e87baf6f59f19278c6f805528298b808dd99b450a22cf741f071";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/vulkan-utils-0.5.11.0-r1-54d4a51bad422a9f3f780ccb8a4a9cedc9d5796b8a16e176fc56cba3134e2a0b.nix;
+        revNum = 1;
+        revTimestamp = "2026-12-31T22:55:01Z";
+        sha256 = "54d4a51bad422a9f3f780ccb8a4a9cedc9d5796b8a16e176fc56cba3134e2a0b";
+      };
+      default = "r1";
     };
   };
   "0.5.2" = {
