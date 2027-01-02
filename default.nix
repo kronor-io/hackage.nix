@@ -1373,6 +1373,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "abcnotation" = import ./nix/abcnotation.nix;
   "abeson" = import ./nix/abeson.nix;
   "abides" = import ./nix/abides.nix;
+  "abliteration" = import ./nix/abliteration.nix;
   "abnf" = import ./nix/abnf.nix;
   "abstract-deque" = import ./nix/abstract-deque.nix;
   "abstract-deque-tests" = import ./nix/abstract-deque-tests.nix;
@@ -6059,6 +6060,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "fast-combinatorics" = import ./nix/fast-combinatorics.nix;
   "fast-digits" = import ./nix/fast-digits.nix;
   "fast-downward" = import ./nix/fast-downward.nix;
+  "fast-html" = import ./nix/fast-html.nix;
   "fast-logger" = import ./nix/fast-logger.nix;
   "fast-math" = import ./nix/fast-math.nix;
   "fast-mult" = import ./nix/fast-mult.nix;
